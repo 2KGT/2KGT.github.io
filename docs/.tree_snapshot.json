@@ -147,7 +147,6 @@
     "repo/dylibs/autoCat",
     "repo/dylibs/autoac",
     "repo/html",
-    "repo/inbox",
     "supabase",
     "supabase/functions",
     "supabase/functions/create-order",
@@ -484,9 +483,12 @@
       "default.txt"
     ],
     "repo/data/desc/tweaks/AutoAC": [
+      "com.kyic.autoac_2.1.144_iphoneos-arm64.html",
+      "com.kyic.autoac_2.1.144_iphoneos-arm64.json",
       "com.kyic.autoac_2.1.91_iphoneos-arm64.html",
       "com.kyic.autoac_2.1.91_iphoneos-arm64.json",
       "default.txt",
+      "v2.1.144.txt",
       "v2.1.91.txt"
     ],
     "repo/data/desc/tweaks/autoac": [
@@ -822,8 +824,10 @@
     ],
     "repo/data/desc/dylibs/AutoAC": [
       "com.kyic.autoac_2.1.141_iphoneos-arm64.json",
+      "com.kyic.autoac_2.1.144_iphoneos-arm64.json",
       "com.kyic.autoac_2.1.91_iphoneos-arm64.json",
       "v2.1.141.txt",
+      "v2.1.144.txt",
       "v2.1.91.txt"
     ],
     "repo/data/desc/dylibs/FbStorySeen": [
@@ -868,7 +872,6 @@
       "about.png",
       "donate.png"
     ],
-    "repo/inbox": [],
     "repo/apps": [],
     "repo/apps/GBox": [
       ".gitkeep"

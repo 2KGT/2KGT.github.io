@@ -1,7 +1,7 @@
 # 📂 CẤU TRÚC HỆ THỐNG
-⏱️ *Cập nhật tự động lúc: 28/11/2026 20:19:20 (Giờ Hà Nội)*
+⏱️ *Cập nhật tự động lúc: 29/11/2026 09:21:15 (Giờ Hà Nội)*
 
-📝 *Thay đổi thư mục so với lần quét trước: ✨ +1 thư mục mới* — xem chi tiết tại `docs/CHANGELOG.md`
+📝 *Thay đổi thư mục so với lần quét trước: 🗑️ -1 thư mục đã xoá* — xem chi tiết tại `docs/CHANGELOG.md`
 
 ```text
 🗺️ Root/
@@ -144,8 +144,9 @@
 │   │   │   ├── 📂 dylibs/
 │   │   │   │   ├── 📂 AutoAC/
 │   │   │   │   │   ├── v2.1.141.txt
+│   │   │   │   │   ├── v2.1.144.txt
 │   │   │   │   │   ├── v2.1.91.txt
-│   │   │   │   │   └── [ 📊 Số lượng: ⚙️ Config .json: 2 file ]
+│   │   │   │   │   └── [ 📊 Số lượng: ⚙️ Config .json: 3 file ]
 │   │   │   │   ├── 📂 AutoRevenuecat/
 │   │   │   │   │   ├── v1.3.1.txt
 │   │   │   │   │   └── [ 📊 Số lượng: ⚙️ Config .json: 3 file ]
@@ -184,10 +185,12 @@
 │   │   │   │       └── [ 📊 Số lượng: ⚙️ Config .json: 1 file ]
 │   │   │   ├── 📂 tweaks/
 │   │   │   │   ├── 📂 AutoAC/
+│   │   │   │   │   ├── com.kyic.autoac_2.1.144_iphoneos-arm64.html
 │   │   │   │   │   ├── com.kyic.autoac_2.1.91_iphoneos-arm64.html
 │   │   │   │   │   ├── default.txt
+│   │   │   │   │   ├── v2.1.144.txt
 │   │   │   │   │   ├── v2.1.91.txt
-│   │   │   │   │   └── [ 📊 Số lượng: ⚙️ Config .json: 1 file ]
+│   │   │   │   │   └── [ 📊 Số lượng: ⚙️ Config .json: 2 file ]
 │   │   │   │   ├── 📂 BHTwitter/
 │   │   │   │   │   ├── BHTwitter_rootless.html
 │   │   │   │   │   ├── default.txt
@@ -557,7 +560,6 @@
 │   │   ├── index.html
 │   │   ├── shop.html
 │   │   └── sign.html
-│   ├── 📂 inbox/
 │   ├── index.html
 │   └── [ 📊 Số lượng: ⚙️ Config .json: 3 file, 🖼️ Ảnh PNG: 1 file ]
 └── 📂 supabase/

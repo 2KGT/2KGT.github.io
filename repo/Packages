@@ -1537,6 +1537,37 @@ SileoDepiction: https://2kgt.github.io/repo/data/desc/tweaks/ytmu/com.ginsu.ytmu
 
 Package: com.kyic.autoac
 Name: AutoAC
+Version: 2.1.144
+Architecture: iphoneos-arm64
+Filename: https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.144/com.kyic.autoac_2.1.144_iphoneos-arm64.deb
+Size: 426466
+MD5sum: 0ba82345ffeed354047ad59f2d42f52f
+SHA1: aa4eec0755228bb6e131810e2868d8cf40576bfa
+SHA256: a5a3473c707415dc7902986e6cc7ee12f086883043d3f51854f668a7ce6703d4
+Author: Kyic
+Maintainer: Kyic
+Depends: mobilesubstrate
+Installed-Size: 1928
+Description: AutoAC tweak (long press + logo YouTube)
+ .
+ ━━ Cập nhật tự động ━━
+ AutoAC v2.1.144 — 29/11/2026
+ .
+ ✨ Tính năng mới
+ • Add files via upload
+ .
+ 📌 Hỗ trợ tốt nhất: YouTube 21.46.3
+ 🧩 Hệ sinh thái: Rootful (iphoneos-arm)
+ 🔗 Tích hợp: YouTube X, NoYTPremium
+ ✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)
+ 🗓️ Phát hành: 29/11/2026
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png
+Depiction: https://2kgt.github.io/repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.144_iphoneos-arm64.html
+SileoDepiction: https://2kgt.github.io/repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.144_iphoneos-arm64.json
+
+Package: com.kyic.autoac
+Name: AutoAC
 Version: 2.1.142
 Architecture: iphoneos-arm64
 Filename: debs/autoac/com.kyic.autoac_2.1.142_iphoneos-arm64.deb
@@ -1596,37 +1627,6 @@ Section: Tweaks
 Icon: https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png
 Depiction: https://2kgt.github.io/repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.141_iphoneos-arm64.html
 SileoDepiction: https://2kgt.github.io/repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.141_iphoneos-arm64.json
-
-Package: com.kyic.autoac
-Name: AutoAC
-Version: 2.1.91
-Architecture: iphoneos-arm64
-Filename: https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.91/com.kyic.autoac_2.1.91_iphoneos-arm64.deb
-Size: 359428
-MD5sum: 163218d1730c8b8c15bd4d92a570800e
-SHA1: 06926a123d2858a0f7ef313e163ddbb046e808ee
-SHA256: ef5cda2601b5c6ad151f263a7a700ced3fd4b24f7001fd9fc4e912714caada2a
-Author: Kyic
-Maintainer: Kyic
-Depends: mobilesubstrate
-Installed-Size: 1684
-Description: AutoAC tweak (long press + logo YouTube)
- .
- ━━ Cập nhật tự động ━━
- AutoAC v2.1.91 — 15/11/2026
- .
- ✨ Tính năng mới
- • Hỗ trợ YouTube 21.83.3 tốt nhất
- .
- 📌 Hỗ trợ tốt nhất: YouTube 21.45.4
- 🧩 Hệ sinh thái: Rootless (iphoneos-arm64)
- 🔗 Tích hợp: YouTube X, NoYTPremium
- ✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)
- 🗓️ Phát hành: 15/11/2026
-Section: Tweaks
-Icon: https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png
-Depiction: https://2kgt.github.io/repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.91_iphoneos-arm64.html
-SileoDepiction: https://2kgt.github.io/repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.91_iphoneos-arm64.json
 
 Package: com.ps.noytpremium
 Name: NoYTPremium

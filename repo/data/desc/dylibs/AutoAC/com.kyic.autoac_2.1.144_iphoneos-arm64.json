@@ -1,0 +1,29 @@
+{
+  "name": "AutoAC",
+  "bundle": "com.kyic.autoac",
+  "version": "2.1.144",
+  "architecture": "iphoneos-arm64",
+  "author": "Kyic",
+  "description": "AutoAC v2.1.144 ✨ Tính năng mới - Add files via upload 📌 Hỗ trợ tốt nhất: YouTube 21.46.3 🧩 Hệ sinh thái: Dylib (inject / sideload) · Rootful (iphoneos-arm) · Rootless (iphoneos-arm64) 🔗 Tích hợp: YouTube X, NoYTPremium ✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được) 🗓️ Phát hành: 29/11/2026",
+  "changelog": "### v2.1.144 (hiện tại)\nAutoAC v2.1.144\n\n✨ Tính năng mới\n- Add files via upload\n\n📌 Hỗ trợ tốt nhất: YouTube 21.46.3\n🧩 Hệ sinh thái: Dylib (inject / sideload) · Rootful (iphoneos-arm) · Rootless (iphoneos-arm64)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 29/11/2026\n\n### v2.1.141\nAutoAC tweak (long press + logo YouTube)\n\n━━ Cập nhật tự động ━━\nAutoAC v2.1.141 — 26/11/2026\n\n🔧 Cải tiến\n• Cập nhật phiên bản v2.1.141\n\n📌 Hỗ trợ tốt nhất: YouTube 21.46.3\n🧩 Hệ sinh thái: Rootful (iphoneos-arm)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 26/11/2026\n\n### v2.1.91\nAutoAC v2.1.91\n\n✨ Tính năng mới\n- Hỗ trợ YouTube 21.83.3 tốt nhất\n\n📌 Hỗ trợ tốt nhất: YouTube 21.45.4\n🧩 Hệ sinh thái: Dylib (inject / sideload) · Rootless (iphoneos-arm64)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 15/11/2026",
+  "icon": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png",
+  "banner": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.webp",
+  "video": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+  "screenshots": [
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+  ],
+  "size": 1860144,
+  "md5": "ffef3fe04b211b54316b1669b3e5e05a",
+  "sha1": "eb40e942c5081ba47253f11269fb972ea80f89d4",
+  "sha256": "0eb6d0f8d4e060196bb42e2f09544164988e10ac9e91eb4ea57ca7a8cfb5240d",
+  "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.144/com.kyic.autoac_2.1.144_iphoneos-arm64.dylib",
+  "versionDate": "2026-11-29T02:20:01Z",
+  "generated_at": "2026-11-29T02:21:10Z"
+}
