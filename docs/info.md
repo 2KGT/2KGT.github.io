@@ -1,5 +1,5 @@
 # 📂 CẤU TRÚC HỆ THỐNG
-⏱️ *Cập nhật tự động lúc: 01/12/2026 20:46:55 (Giờ Hà Nội)*
+⏱️ *Cập nhật tự động lúc: 01/12/2026 20:48:35 (Giờ Hà Nội)*
 
 ```text
 🗺️ Root/
@@ -437,7 +437,7 @@
 │   │   │   │   └── [ 📊 Số lượng: 📸 Ảnh JPG: 6 file ]
 │   │   │   ├── 📂 autoac/
 │   │   │   │   ├── .gitkeep
-│   │   │   │   └── [ 📊 Số lượng: 📸 Ảnh JPEG: 8 file ]
+│   │   │   │   └── [ 📊 Số lượng: 📸 Ảnh JPEG: 6 file ]
 │   │   │   └── 📂 ytplus/
 │   │   │       ├── .gitkeep
 │   │   │       └── [ 📊 Số lượng: 📸 Ảnh JPG: 8 file, 🖼️ Ảnh PNG: 1 file ]

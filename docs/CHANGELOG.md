@@ -6,12 +6,12 @@
 
 | Tiêu đề | Nội dung |
 |---|---|
-| ⏱️ Time | 01/12/2026 20:46 |
+| ⏱️ Time | 01/12/2026 20:48 |
 | 👤 Author | 2K |
-| 💬 Commit | Delete repo/data/images/autoac/AutoAC_7.jpeg |
+| 💬 Commit | Delete repo/data/images/autoac/AutoAC_9.jpeg |
 | 📊 Overview | 28 file · 0 thư mục thay đổi |
 | 🛠️ Các thay đổi | <details><summary>✏️ Sửa (28)</summary><br>`repo/apps.json`<br>`repo/data/desc/dylibs/AutoAC/com.kyic.autoac_2.1.141_iphoneos-arm64.json`<br>`repo/data/desc/dylibs/AutoAC/com.kyic.autoac_2.1.144_iphoneos-arm64.json`<br>`repo/data/desc/dylibs/AutoAC/com.kyic.autoac_2.1.91_iphoneos-arm64.json`<br>`repo/data/desc/dylibs/Autocat/com.kyic.autocat_1.3.1_iphoneos-arm.json`<br>`repo/data/desc/dylibs/Autocat/com.kyic.autocat_1.3.1_iphoneos-arm64.json`<br>`repo/data/desc/dylibs/Autocat/com.kyic.autocat_1.3.1_iphoneos-arm64e.json`<br>`repo/data/desc/dylibs/DLTwitter/DLTwitter.json`<br>`repo/data/desc/dylibs/FbStorySeen/FbStorySeen.json`<br>`repo/data/desc/dylibs/FixIpa/FixIpa.json`<br>`repo/data/desc/dylibs/Ghi a\314\202m ta\314\206\314\201t ma\314\200n/Ghi a\314\202m ta\314\206\314\201t ma\314\200n.json`<br>`repo/data/desc/dylibs/Ghi \303\242m t\341\272\257t m\303\240n/Ghi \303\242m t\341\272\257t m\303\240n.json`<br>`repo/data/desc/dylibs/Lead/com.w3ltyyy.lead_1.3.3_iphoneos-arm.json`<br>`repo/data/desc/dylibs/Lead/com.w3ltyyy.lead_1.4.2_iphoneos-arm.json`<br>`repo/data/desc/dylibs/Lead/com.w3ltyyy.lead_1.4.3_iphoneos-arm.json`<br>`repo/data/desc/dylibs/LoadControl/LoadControl.json`<br>`repo/data/desc/dylibs/SideloadFixerLol/sideloadFixerLol.json`<br>`repo/data/desc/dylibs/SideloadKeychainFix/sideloadKeychainFix.json`<br>`repo/data/desc/dylibs/Sideloadbypass1/Sideloadbypass1.json`<br>`repo/data/desc/dylibs/Sideloadbypass2/Sideloadbypass2.json`<br>`repo/data/desc/dylibs/TWIGalaxy/TWIGalaxy.json`<br>`repo/data/desc/dylibs/TwitDate/TwitDate.json`<br>`repo/data/desc/dylibs/XLogin/XLogin.json`<br>`repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.141_iphoneos-arm64.json`<br>`repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.142_iphoneos-arm64.json`<br>`repo/data/desc/wiki/wikidylibs.json`<br>`repo/debs.json`<br>`repo/dylibs.json`</details> |
-| ❓ Nguyên nhân | Hệ thống tự động kích hoạt khi có push lên nhánh main · Cập nhật mô tả ứng dụng (depiction) · Commit: Delete repo/data/images/autoac/AutoAC_7.jpeg |
+| ❓ Nguyên nhân | Hệ thống tự động kích hoạt khi có push lên nhánh main · Cập nhật mô tả ứng dụng (depiction) · Commit: Delete repo/data/images/autoac/AutoAC_9.jpeg |
 | 🎯 Kết quả | ✅ Hoàn tất<br><br>📄 File (28): ✏️ Sửa 28 |
 
 ---
