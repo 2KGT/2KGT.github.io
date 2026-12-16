@@ -1,0 +1,236 @@
+{
+  "name": "Kyic storage · Dylibs",
+  "identifier": "com.kyic.dylibs",
+  "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+  "apps": [
+    {
+      "name": "FixIpa",
+      "bundleIdentifier": "com.kyic.fixipa",
+      "developerName": "Kyic storage",
+      "subtitle": "Dylib Sideload",
+      "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+      "tintColor": "848ef9",
+      "version": "1.0-arm64",
+      "versionDate": "2026-12-16T06:30:02Z",
+      "size": 235136,
+      "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/FixIpa.dylib",
+      "versions": [
+        {
+          "version": "1.0-arm64",
+          "date": "2026-12-16T06:30:02Z",
+          "size": 235136,
+          "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/FixIpa.dylib",
+          "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+          "architecture": "iphoneos-arm64",
+          "md5": "5eb5541d0e9e17d2ff3b84cd342c71c3",
+          "sha1": "efbe251f7386428c700ce02e8018a3b7212e52fb",
+          "sha256": "7cadeeaf5880a2b3bf5e3bb40bd99e609f18eb62ddf5a1b889a0bea14eee9421"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+      ],
+      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "appPermissions": {}
+    },
+    {
+      "name": "LoadControl",
+      "bundleIdentifier": "com.kyic.loadcontrol",
+      "developerName": "Kyic storage",
+      "subtitle": "Dylib Sideload",
+      "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+      "tintColor": "848ef9",
+      "version": "1.0-arm64",
+      "versionDate": "2026-12-16T06:30:02Z",
+      "size": 6480704,
+      "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/LoadControl.dylib",
+      "versions": [
+        {
+          "version": "1.0-arm64",
+          "date": "2026-12-16T06:30:02Z",
+          "size": 6480704,
+          "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/LoadControl.dylib",
+          "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+          "architecture": "iphoneos-arm64",
+          "md5": "d9566beaf78f13cf44e179c63aa11333",
+          "sha1": "79406a163bd4e82efa9abc04526391efc79aa20a",
+          "sha256": "8cd82906478fd3911167d315e3fa779e6314b8481f04c446431ae99559e6772c"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+      ],
+      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "appPermissions": {}
+    },
+    {
+      "name": "Sideloadbypass1",
+      "bundleIdentifier": "com.kyic.sideloadbypass1",
+      "developerName": "Kyic storage",
+      "subtitle": "Dylib Sideload",
+      "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+      "tintColor": "848ef9",
+      "version": "1.0-arm64",
+      "versionDate": "2026-12-16T06:30:02Z",
+      "size": 235856,
+      "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass1.dylib",
+      "versions": [
+        {
+          "version": "1.0-arm64",
+          "date": "2026-12-16T06:30:02Z",
+          "size": 235856,
+          "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass1.dylib",
+          "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+          "architecture": "iphoneos-arm64",
+          "md5": "4b14c86325fd26d199c200bffa02ed6d",
+          "sha1": "4253c87eb483f492e3a5943b090da98591339d79",
+          "sha256": "6d67f34b3e0732ad4038c562396b919830817906fa8fc2de6dbe0ebb8c3ee10e"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+      ],
+      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "appPermissions": {}
+    },
+    {
+      "name": "Sideloadbypass2",
+      "bundleIdentifier": "com.kyic.sideloadbypass2",
+      "developerName": "Kyic storage",
+      "subtitle": "Dylib Sideload",
+      "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+      "tintColor": "848ef9",
+      "version": "1.0-arm64",
+      "versionDate": "2026-12-16T06:30:02Z",
+      "size": 102560,
+      "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass2.dylib",
+      "versions": [
+        {
+          "version": "1.0-arm64",
+          "date": "2026-12-16T06:30:02Z",
+          "size": 102560,
+          "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass2.dylib",
+          "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+          "architecture": "iphoneos-arm64",
+          "md5": "9803e23ab456344981edcde4a7a5261b",
+          "sha1": "c5316abdb891956432b71bfe9c7af002f53a2190",
+          "sha256": "d1c1aec58ae153e573353259c6084cc95aa2d5e7c90738f7c781b27a371f0740"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+      ],
+      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "appPermissions": {}
+    },
+    {
+      "name": "SideloadFixerLol",
+      "bundleIdentifier": "com.kyic.sideloadfixerlol",
+      "developerName": "Kyic storage",
+      "subtitle": "Dylib Sideload",
+      "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+      "tintColor": "848ef9",
+      "version": "1.0-arm64",
+      "versionDate": "2026-12-16T06:30:02Z",
+      "size": 90467,
+      "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadFixerLol.dylib",
+      "versions": [
+        {
+          "version": "1.0-arm64",
+          "date": "2026-12-16T06:30:02Z",
+          "size": 90467,
+          "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadFixerLol.dylib",
+          "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+          "architecture": "iphoneos-arm64",
+          "md5": "66fbb33ec87ff0b59aaa4f23c4d89af9",
+          "sha1": "7f502740e81b28e9c9ba6ae7727a5273c68f282c",
+          "sha256": "d6deb84a6694ab03819b0f1392886bd962c2f6a72ed0dc36e497dd1a8a3e35f5"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+      ],
+      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "appPermissions": {}
+    },
+    {
+      "name": "SideloadKeychainFix",
+      "bundleIdentifier": "com.kyic.sideloadkeychainfix",
+      "developerName": "Kyic storage",
+      "subtitle": "Dylib Sideload",
+      "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
+      "tintColor": "848ef9",
+      "version": "1.0-arm64",
+      "versionDate": "2026-12-16T06:30:02Z",
+      "size": 70176,
+      "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadKeychainFix.dylib",
+      "versions": [
+        {
+          "version": "1.0-arm64",
+          "date": "2026-12-16T06:30:02Z",
+          "size": 70176,
+          "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadKeychainFix.dylib",
+          "localizedDescription": "Cập nhật phiên bản Dylib v1.0 từ Kyic Store.\n\nKiến trúc: iphoneos-arm64",
+          "architecture": "iphoneos-arm64",
+          "md5": "c700e9b25fc7d1ceaf102ac8cf90d0be",
+          "sha1": "5df085b6d5a90dd8fe0e0b392a248e8c96443ca8",
+          "sha256": "f8d81929c4de5799c9f5cb5b3e7d7410a7374224bef63afe88128f66fc351d79"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_6.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_7.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_8.jpeg"
+      ],
+      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "appPermissions": {}
+    }
+  ],
+  "news": []
+}
