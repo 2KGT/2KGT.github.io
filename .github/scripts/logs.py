@@ -1,5 +1,7 @@
+# version: 1.2.0 | 2026-12-16 | bỏ docs/.tree_snapshot.json (mốc so sánh lấy từ git HEAD; chỉ tạo docs/info.md + CHANGELOG.md; thư mục rỗng không tính); GIỮ tổng kết theo năm. Bản dùng chung cho repo build + repo kho
 # .github/scripts/logs.py
 import os
+import re
 import json
 import subprocess
 import datetime
@@ -16,58 +18,49 @@ def now_hanoi():
 
 
 # ==========================================
-# PHẦN 0: SNAPSHOT CÂY THƯ MỤC (dùng chung cho changelog + info.md)
+# PHẦN 0: SO SÁNH CÂY THƯ MỤC (dùng chung cho changelog + info.md)
 # ==========================================
-# Vì git không track thư mục rỗng, ta tự chụp ảnh toàn bộ cây thư mục mỗi
-# lần chạy và so sánh với ảnh chụp lần trước để phát hiện thư mục mới /
-# thư mục bị xoá / thư mục đổi tên — độc lập hoàn toàn với git status.
+# Mốc so sánh = commit HEAD (trạng thái đã lưu ở lần chạy trước, vì mỗi lần chạy đều commit
+# kết quả). Không cần lưu file snapshot riêng. Thư mục "có thật" = thư mục chứa ít nhất 1 tệp
+# (git không lưu thư mục rỗng nên thư mục rỗng không tính).
 
-SNAPSHOT_PATH = "docs/.tree_snapshot.json"
 EXCLUDE_DIRS = {'.git', 'docs', 'node_modules', '.venv', '__pycache__'}
+LEGACY_SNAPSHOT = "docs/.tree_snapshot.json"      # file cũ — tự xoá nếu còn sót
+
+
+def _build_dir_maps(files):
+    """files: danh sách đường dẫn tệp (dùng '/'). Trả (dirs, dir_children) theo đúng bộ lọc cũ."""
+    dirs = set()
+    dir_children = {}
+    for f in files:
+        parts = f.split("/")
+        if len(parts) < 2:
+            continue
+        folders, name = parts[:-1], parts[-1]
+        if any(d in EXCLUDE_DIRS or d.startswith('.') for d in folders):
+            continue
+        for i in range(1, len(folders) + 1):
+            dirs.add("/".join(folders[:i]))
+        dir_children.setdefault("/".join(folders), []).append(name)
+    return dirs, {k: sorted(v) for k, v in dir_children.items()}
 
 
 def scan_directory_tree(root="."):
-    """
-    Quét đệ quy toàn bộ thư mục, trả về:
-    - dirs: set các đường dẫn thư mục (tương đối, dùng '/' làm phân tách)
-    - dir_children: dict {đường dẫn thư mục: sorted set tên file con trực tiếp}
-      (dùng để suy luận đổi tên thư mục bằng cách so khớp nội dung)
-    """
-    dirs = set()
-    dir_children = {}
-
-    for current_root, subdirs, files in os.walk(root):
+    """Trạng thái HIỆN TẠI trên đĩa: (dirs, dir_children) — chỉ tính thư mục có tệp."""
+    files = []
+    for current_root, subdirs, names in os.walk(root):
         subdirs[:] = [d for d in subdirs if d not in EXCLUDE_DIRS and not d.startswith('.')]
-
         rel_root = os.path.relpath(current_root, root)
         rel_root = "" if rel_root == "." else rel_root.replace(os.sep, "/")
-
-        if rel_root != "":
-            dirs.add(rel_root)
-            dir_children[rel_root] = sorted(files)
-
-        for d in subdirs:
-            child_path = f"{rel_root}/{d}" if rel_root else d
-            dirs.add(child_path)
-
-    return dirs, dir_children
+        files += [f"{rel_root}/{n}" if rel_root else n for n in names]
+    return _build_dir_maps(files)
 
 
 def load_previous_snapshot():
-    if not os.path.exists(SNAPSHOT_PATH):
-        return set(), {}
-    try:
-        with open(SNAPSHOT_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        return set(data.get("dirs", [])), data.get("dir_children", {})
-    except Exception:
-        return set(), {}
-
-
-def save_snapshot(dirs, dir_children):
-    os.makedirs(os.path.dirname(SNAPSHOT_PATH), exist_ok=True)
-    with open(SNAPSHOT_PATH, "w", encoding="utf-8") as f:
-        json.dump({"dirs": sorted(dirs), "dir_children": dir_children}, f, ensure_ascii=False, indent=2)
+    """Trạng thái ở commit HEAD (lần chạy trước). Không có git/HEAD → coi như rỗng."""
+    out = subprocess.run("git ls-tree -r --name-only -z HEAD", shell=True,
+                         capture_output=True, text=True, encoding="utf-8").stdout
+    return _build_dir_maps([p for p in out.split("\0") if p])
 
 
 def diff_directory_changes(old_dirs, old_children, new_dirs, new_children):
@@ -268,7 +261,7 @@ def build_ci_status_table():
 def build_change_stats(grouped, dir_diff):
     """
     Thống kê số liệu thay đổi: số file theo từng loại hành động + số thư
-    mục thêm/xoá/đổi tên phát hiện được qua snapshot cây.
+    mục thêm/xoá/đổi tên phát hiện được bằng cách so cây thư mục với commit HEAD.
     """
     stats = []
     file_total = sum(len(v) for v in grouped.values())
@@ -423,35 +416,103 @@ def build_changelog_entry(dir_diff):
     return "\n".join(lines)
 
 
+ENTRIES_MARK = "<!-- CHANGELOG_ENTRIES -->"
+SUMMARY_MARK = "<!-- YEAR_SUMMARIES -->"
+CHANGELOG_HEADER = (
+    "# 🏛 Core System Changelog\n\n"
+    "> *Ghi nhận thay đổi tự động. Mới nhất ở trên cùng. Mỗi sang năm mới, nhật ký được làm mới và "
+    "tóm tắt năm cũ ở mục cuối trang.*\n\n"
+)
+SUMMARY_TITLE = "## 📚 Tổng kết các năm trước"
+SUMMARY_COLS = "| Năm | Số lượt | Tổng thay đổi | File (thêm · sửa · xoá) | Nguyên nhân chính | Từ – đến |\n|---|---|---|---|---|---|"
+_TIME_RE = re.compile(r"⏱️ Time \| (\d{2})/(\d{2})/(\d{4})")
+_OVERVIEW_RE = re.compile(r"Overview \| (\d+) file · (\d+) thư mục")
+_CAUSE_RE = re.compile(r"Nguyên nhân \| ([^|\n]+) \|")
+_ACTION_RE = {
+    "add": re.compile(r"✨ Thêm \((\d+)\)"),
+    "mod": re.compile(r"✏️ Sửa \((\d+)\)"),
+    "del": re.compile(r"🗑️ Xoá \((\d+)\)"),
+}
+
+
+def _split_changelog(content):
+    """Tách file thành (đầu, danh sách block lượt chạy, các dòng tổng kết năm cũ)."""
+    head, _, rest = content.partition(ENTRIES_MARK)
+    entries_part, _, sums_part = rest.partition(SUMMARY_MARK)
+    blocks = [b.strip("\n") for b in entries_part.split("\n---\n") if "| Tiêu đề |" in b]
+    rows = {}
+    for line in sums_part.splitlines():
+        m = re.match(r"^\|\s*(\d{4})\s*\|", line)
+        if m:
+            rows[int(m.group(1))] = line.rstrip()
+    return head, blocks, rows
+
+
+def _block_year(block):
+    m = _TIME_RE.search(block)
+    return int(m.group(3)) if m else None
+
+
+def summarize_year(year, blocks):
+    """1 dòng tổng kết ngắn cho 1 năm từ các block của năm đó."""
+    files = dirs = add = mod = dele = 0
+    causes = {}
+    dates = []
+    for b in blocks:
+        m = _OVERVIEW_RE.search(b)
+        if m:
+            files += int(m.group(1)); dirs += int(m.group(2))
+        add += sum(int(x) for x in _ACTION_RE["add"].findall(b))
+        mod += sum(int(x) for x in _ACTION_RE["mod"].findall(b))
+        dele += sum(int(x) for x in _ACTION_RE["del"].findall(b))
+        c = _CAUSE_RE.search(b)
+        if c:
+            k = c.group(1).strip(); causes[k] = causes.get(k, 0) + 1
+        t = _TIME_RE.search(b)
+        if t:
+            dates.append((t.group(2), t.group(1)))   # (tháng, ngày) để sắp xếp
+    top = ", ".join(f"{k} ({v})" for k, v in sorted(causes.items(), key=lambda x: -x[1])[:3]) or "—"
+    span = f"{min(dates)[1]}/{min(dates)[0]} – {max(dates)[1]}/{max(dates)[0]}" if dates else "—"
+    return (f"| {year} | {len(blocks)} | {files} file · {dirs} thư mục | ✨ {add} · ✏️ {mod} · 🗑️ {dele} | {top} | {span} |")
+
+
 def write_changelog(entry):
-    """Tạo docs/CHANGELOG.md nếu chưa có, rồi chèn block mới ngay dưới marker, mới nhất ở trên cùng."""
-    header = (
-        "# 🏛 Core System Changelog\n\n"
-        "> *Ghi nhận thay đổi tự động. Mới nhất ở trên cùng.*\n\n"
-        "<!-- CHANGELOG_ENTRIES -->\n"
-    )
+    """
+    docs/CHANGELOG.md: chỉ giữ các lượt của NĂM HIỆN TẠI (mới nhất ở trên). Sang năm mới → tự tóm tắt năm cũ thành 1 dòng
+    ở mục "Tổng kết các năm trước" (cuối trang) rồi bỏ chi tiết năm cũ. Chi tiết cũ vẫn xem được trong lịch sử git.
+    Không phụ thuộc marker năm: năm của từng lượt đọc từ ô "⏱️ Time" nên file cũ/bị sửa tay vẫn xử lý đúng.
+    """
+    path = "docs/CHANGELOG.md"
+    year_now = now_hanoi().year
+    content = ""
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            content = f.read()
+    if ENTRIES_MARK not in content:
+        content = CHANGELOG_HEADER + ENTRIES_MARK + "\n"   # thiếu marker → dựng lại khung chuẩn
 
-    if not os.path.exists("docs/CHANGELOG.md"):
-        with open("docs/CHANGELOG.md", "w", encoding="utf-8") as f:
-            f.write(header)
+    _, blocks, rows = _split_changelog(content)
+    if entry:
+        blocks.insert(0, entry.strip("\n"))
 
-    if not entry:
-        return
+    # Gom theo năm; năm < năm nay → tóm tắt (không ghi đè dòng tổng kết đã có của năm đó)
+    keep, old_by_year = [], {}
+    for b in blocks:
+        y = _block_year(b) or year_now
+        if y < year_now:
+            old_by_year.setdefault(y, []).append(b)
+        else:
+            keep.append(b)
+    for y, bs in old_by_year.items():
+        rows.setdefault(y, summarize_year(y, bs))
 
-    with open("docs/CHANGELOG.md", "r", encoding="utf-8") as f:
-        content = f.read()
-
-    if "<!-- CHANGELOG_ENTRIES -->" not in content:
-        content = header  # file cũ sai định dạng / bị sửa tay -> reset lại header chuẩn
-
-    block = entry + "\n\n---\n"
-    content = content.replace(
-        "<!-- CHANGELOG_ENTRIES -->",
-        "<!-- CHANGELOG_ENTRIES -->\n\n" + block,
-    )
-
-    with open("docs/CHANGELOG.md", "w", encoding="utf-8") as f:
-        f.write(content)
+    out = CHANGELOG_HEADER + ENTRIES_MARK + "\n\n"
+    out += "".join(b + "\n\n---\n\n" for b in keep)
+    out += SUMMARY_MARK + "\n"
+    if rows:
+        out += f"{SUMMARY_TITLE}\n\n{SUMMARY_COLS}\n" + "\n".join(rows[y] for y in sorted(rows, reverse=True)) + "\n"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(out)
 
 
 def generate_changelog(dir_diff):
@@ -562,7 +623,7 @@ def generate_tree(dir_diff):
 def main():
     os.makedirs("docs", exist_ok=True)
 
-    # 0) Chụp ảnh cây thư mục hiện tại + so sánh với lần chạy trước
+    # 0) Lấy cây thư mục hiện tại + so sánh với commit HEAD (lần chạy trước)
     #    (phải làm trước generate_changelog vì changelog cần dir_diff để
     #    ghi nhận thư mục thêm/xoá/đổi tên — git không thấy được điều này)
     old_dirs, old_children = load_previous_snapshot()
@@ -575,8 +636,9 @@ def main():
     # 2) Cây thư mục sau (chụp lại trạng thái mới nhất, gồm cả CHANGELOG.md)
     generate_tree(dir_diff)
 
-    # 3) Lưu snapshot mới làm baseline cho lần chạy kế tiếp
-    save_snapshot(new_dirs, new_children)
+    # 3) Dọn file snapshot cũ (không còn dùng — mốc so sánh nay là commit HEAD)
+    if os.path.exists(LEGACY_SNAPSHOT):
+        os.remove(LEGACY_SNAPSHOT)
 
 
 if __name__ == "__main__":
