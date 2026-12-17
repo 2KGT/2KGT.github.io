@@ -12,13 +12,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png",
       "tintColor": "848ef9",
       "version": "2.1.142",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 428136,
       "downloadURL": "debs/autoac/com.kyic.autoac_2.1.142_iphoneos-arm64.deb",
       "versions": [
         {
           "version": "2.1.142",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 428136,
           "downloadURL": "debs/autoac/com.kyic.autoac_2.1.142_iphoneos-arm64.deb",
           "localizedDescription": "🔧 Cải tiến\n- Cập nhật phiên bản v2.1.142\n\n📌 Hỗ trợ tốt nhất: YouTube 21.46.3\n🧩 Hệ sinh thái: Rootful (iphoneos-arm)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 28/11/2026",
@@ -29,7 +29,7 @@
         },
         {
           "version": "2.1.141",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 426938,
           "downloadURL": "debs/autoac/com.kyic.autoac_2.1.141_iphoneos-arm64.deb",
           "localizedDescription": "🔧 Cải tiến\n- Cập nhật phiên bản v2.1.141\n\n📌 Hỗ trợ tốt nhất: YouTube 21.46.3\n🧩 Hệ sinh thái: Dylib (inject / sideload) · Rootful (iphoneos-arm) · Rootless (iphoneos-arm64)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 26/11/2026",
@@ -59,13 +59,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/BiliBili.png",
       "tintColor": "848ef9",
       "version": "3.3.0",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 3406610,
       "downloadURL": "debs/bilibili/iOSGods.doantien.bilibili_3.3-arm.deb",
       "versions": [
         {
           "version": "3.3.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 3406610,
           "downloadURL": "debs/bilibili/iOSGods.doantien.bilibili_3.3-arm.deb",
           "localizedDescription": "Cập nhật lên v3.3.0.",
@@ -97,13 +97,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/cc18.jpg",
       "tintColor": "848ef9",
       "version": "0.0.3",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 4414,
       "downloadURL": "debs/cc18/com.dvntm.cc18_0.0.3_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "0.0.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4408,
           "downloadURL": "debs/cc18/com.dvntm.cc18_0.0.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v0.0.3.",
@@ -114,7 +114,7 @@
         },
         {
           "version": "0.0.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4494,
           "downloadURL": "debs/cc18/com.dvntm.cc18_0.0.3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v0.0.3.",
@@ -125,7 +125,7 @@
         },
         {
           "version": "0.0.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4414,
           "downloadURL": "debs/cc18/com.dvntm.cc18_0.0.3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v0.0.3.",
@@ -157,13 +157,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/ccappicon.jpg",
       "tintColor": "848ef9",
       "version": "0.0.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 3068,
       "downloadURL": "debs/ccappicon/com.dvntm.ccappicon_0.0.1_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 3060,
           "downloadURL": "debs/ccappicon/com.dvntm.ccappicon_0.0.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -174,7 +174,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 3136,
           "downloadURL": "debs/ccappicon/com.dvntm.ccappicon_0.0.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -185,7 +185,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 3068,
           "downloadURL": "debs/ccappicon/com.dvntm.ccappicon_0.0.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -217,13 +217,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/fastlock.jpg",
       "tintColor": "848ef9",
       "version": "1.0.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 381912,
       "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0.1_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "1.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 383176,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.1.",
@@ -234,7 +234,7 @@
         },
         {
           "version": "1.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 383248,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.0.1.",
@@ -245,7 +245,7 @@
         },
         {
           "version": "1.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 381912,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.0.1.",
@@ -256,7 +256,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 381912,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -267,7 +267,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 381870,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -278,7 +278,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 380868,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_1.0_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -289,7 +289,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 39280,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_0.0.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -300,7 +300,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 39324,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_0.0.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -311,7 +311,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 37784,
           "downloadURL": "debs/fastlock/com.dvntm.fastlock_0.0.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -343,13 +343,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/flow.jpg",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 228062,
       "downloadURL": "debs/flow/com.dvntm.flow_1.0_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 228538,
           "downloadURL": "debs/flow/com.dvntm.flow_1.0_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -360,7 +360,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 228568,
           "downloadURL": "debs/flow/com.dvntm.flow_1.0_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -371,7 +371,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 228062,
           "downloadURL": "debs/flow/com.dvntm.flow_1.0_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -403,13 +403,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/glow.jpg",
       "tintColor": "848ef9",
       "version": "1.3.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 6905238,
       "downloadURL": "debs/glow/com.dvntm.glow_1.3.1_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "1.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6902718,
           "downloadURL": "debs/glow/com.dvntm.glow_1.3.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.1.",
@@ -420,7 +420,7 @@
         },
         {
           "version": "1.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6899448,
           "downloadURL": "debs/glow/com.dvntm.glow_1.3.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.3.1.",
@@ -431,7 +431,7 @@
         },
         {
           "version": "1.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6905238,
           "downloadURL": "debs/glow/com.dvntm.glow_1.3.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.3.1.",
@@ -442,7 +442,7 @@
         },
         {
           "version": "1.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6900216,
           "downloadURL": "debs/glow/com.dvntm.glow_1.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.",
@@ -453,7 +453,7 @@
         },
         {
           "version": "1.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6899842,
           "downloadURL": "debs/glow/com.dvntm.glow_1.3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.3.",
@@ -464,7 +464,7 @@
         },
         {
           "version": "1.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6901330,
           "downloadURL": "debs/glow/com.dvntm.glow_1.3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.3.",
@@ -475,7 +475,7 @@
         },
         {
           "version": "1.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6869286,
           "downloadURL": "debs/glow/com.dvntm.glow_1.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.2.",
@@ -486,7 +486,7 @@
         },
         {
           "version": "1.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6865466,
           "downloadURL": "debs/glow/com.dvntm.glow_1.2_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.2.",
@@ -497,7 +497,7 @@
         },
         {
           "version": "1.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6875506,
           "downloadURL": "debs/glow/com.dvntm.glow_1.2_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.2.",
@@ -508,7 +508,7 @@
         },
         {
           "version": "1.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7803030,
           "downloadURL": "debs/glow/com.dvntm.glow_1.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.1.",
@@ -519,7 +519,7 @@
         },
         {
           "version": "1.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7798976,
           "downloadURL": "debs/glow/com.dvntm.glow_1.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.1.",
@@ -530,7 +530,7 @@
         },
         {
           "version": "1.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7804746,
           "downloadURL": "debs/glow/com.dvntm.glow_1.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.1.",
@@ -541,7 +541,7 @@
         },
         {
           "version": "1.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 685226,
           "downloadURL": "debs/glow/com.dvntm.glow_1.0.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.1.",
@@ -552,7 +552,7 @@
         },
         {
           "version": "1.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 686320,
           "downloadURL": "debs/glow/com.dvntm.glow_1.0.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.0.1.",
@@ -563,7 +563,7 @@
         },
         {
           "version": "1.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 685238,
           "downloadURL": "debs/glow/com.dvntm.glow_1.0.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.0.1.",
@@ -574,7 +574,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 685238,
           "downloadURL": "debs/glow/com.dvntm.glow_1.0_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -585,7 +585,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 685718,
           "downloadURL": "debs/glow/com.dvntm.glow_1.0_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -596,7 +596,7 @@
         },
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 683950,
           "downloadURL": "debs/glow/com.dvntm.glow_1.0_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -628,13 +628,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/infuseplus.jpg",
       "tintColor": "848ef9",
       "version": "2.5",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 454554,
       "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.5_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "2.5",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 454810,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.5_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.5.",
@@ -645,7 +645,7 @@
         },
         {
           "version": "2.5",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 455058,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.5_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.5.",
@@ -656,7 +656,7 @@
         },
         {
           "version": "2.5",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 454554,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.5_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.5.",
@@ -667,7 +667,7 @@
         },
         {
           "version": "2.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 446384,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.4.1.",
@@ -678,7 +678,7 @@
         },
         {
           "version": "2.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 446736,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.4.1.",
@@ -689,7 +689,7 @@
         },
         {
           "version": "2.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 445702,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.4.1.",
@@ -700,7 +700,7 @@
         },
         {
           "version": "2.4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 445474,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.4_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.4.",
@@ -711,7 +711,7 @@
         },
         {
           "version": "2.4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 445656,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.4_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.4.",
@@ -722,7 +722,7 @@
         },
         {
           "version": "2.4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 445362,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.4_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.4.",
@@ -733,7 +733,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 421452,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.3.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -744,7 +744,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 422420,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.3.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -755,7 +755,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 421432,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.3.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -766,7 +766,7 @@
         },
         {
           "version": "2.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 416568,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.",
@@ -777,7 +777,7 @@
         },
         {
           "version": "2.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 416962,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.",
@@ -788,7 +788,7 @@
         },
         {
           "version": "2.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 416486,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.",
@@ -799,7 +799,7 @@
         },
         {
           "version": "2.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 406180,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.2.",
@@ -810,7 +810,7 @@
         },
         {
           "version": "2.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 405960,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.2.",
@@ -821,7 +821,7 @@
         },
         {
           "version": "2.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 405142,
           "downloadURL": "debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.2.",
@@ -853,13 +853,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.4.2",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 4163898,
       "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.4.2_iphoneos-arm.deb",
       "versions": [
         {
           "version": "1.4.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4163898,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.4.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.4.2.",
@@ -870,7 +870,7 @@
         },
         {
           "version": "1.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4148842,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.4.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.4.1.",
@@ -881,7 +881,7 @@
         },
         {
           "version": "1.4.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4132724,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.4.0_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.4.0.",
@@ -892,7 +892,7 @@
         },
         {
           "version": "1.3.9",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4083280,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.3.9_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.9.",
@@ -903,7 +903,7 @@
         },
         {
           "version": "1.3.7",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4059076,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.3.7_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.7.",
@@ -914,7 +914,7 @@
         },
         {
           "version": "1.3.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4072972,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.3.6_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.6.",
@@ -925,7 +925,7 @@
         },
         {
           "version": "1.3.5",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4067120,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.3.5_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.5.",
@@ -936,7 +936,7 @@
         },
         {
           "version": "1.3.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4093124,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.3.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.3.",
@@ -947,7 +947,7 @@
         },
         {
           "version": "1.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4113068,
           "downloadURL": "debs/Lead/com.w3ltyyy.lead_1.3.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.1.",
@@ -972,13 +972,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "4.5",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 6425314,
       "downloadURL": "debs/BHTwitter/BHTwitter_rootless.deb",
       "versions": [
         {
           "version": "4.5",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6425314,
           "downloadURL": "debs/BHTwitter/BHTwitter_rootless.deb",
           "localizedDescription": "Cập nhật lên v4.5.",
@@ -989,7 +989,7 @@
         },
         {
           "version": "5.2-1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7135864,
           "downloadURL": "debs/NFB/NFB-rootless.deb",
           "localizedDescription": "Cập nhật lên v5.2-1.",
@@ -1021,13 +1021,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/twlegacy.jpg",
       "tintColor": "848ef9",
       "version": "0.0.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 6018,
       "downloadURL": "debs/twlegacy/com.dvntm.twlegacy_0.0.1_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 5960,
           "downloadURL": "debs/twlegacy/com.dvntm.twlegacy_0.0.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -1038,7 +1038,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6036,
           "downloadURL": "debs/twlegacy/com.dvntm.twlegacy_0.0.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -1049,7 +1049,7 @@
         },
         {
           "version": "0.0.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6018,
           "downloadURL": "debs/twlegacy/com.dvntm.twlegacy_0.0.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v0.0.1.",
@@ -1081,13 +1081,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0.7",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 2842,
       "downloadURL": "debs/noytpremium/noytpremium_1.0.7_arm.deb",
       "versions": [
         {
           "version": "1.0.7",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 2842,
           "downloadURL": "debs/noytpremium/noytpremium_1.0.7_arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.7.",
@@ -1119,13 +1119,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/oledkeyboard.jpg",
       "tintColor": "848ef9",
       "version": "0.0.3",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 4610,
       "downloadURL": "debs/oledkeyboard/com.dvntm.oledkeyboard_0.0.3_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "0.0.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4598,
           "downloadURL": "debs/oledkeyboard/com.dvntm.oledkeyboard_0.0.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v0.0.3.",
@@ -1136,7 +1136,7 @@
         },
         {
           "version": "0.0.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4686,
           "downloadURL": "debs/oledkeyboard/com.dvntm.oledkeyboard_0.0.3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v0.0.3.",
@@ -1147,7 +1147,7 @@
         },
         {
           "version": "0.0.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 4610,
           "downloadURL": "debs/oledkeyboard/com.dvntm.oledkeyboard_0.0.3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v0.0.3.",
@@ -1179,13 +1179,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/orwellvk.jpg",
       "tintColor": "848ef9",
       "version": "1.2",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 10259520,
       "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.2_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "1.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10264266,
           "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.2.",
@@ -1196,7 +1196,7 @@
         },
         {
           "version": "1.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10269210,
           "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.2_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.2.",
@@ -1207,7 +1207,7 @@
         },
         {
           "version": "1.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10259520,
           "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.2_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.2.",
@@ -1218,7 +1218,7 @@
         },
         {
           "version": "1.1.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10214918,
           "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.1.6_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.1.6.",
@@ -1229,7 +1229,7 @@
         },
         {
           "version": "1.1.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10209882,
           "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.1.6_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.1.6.",
@@ -1240,7 +1240,7 @@
         },
         {
           "version": "1.1.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10212080,
           "downloadURL": "debs/orwellvk/com.dvntm.ovk_1.1.6_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.1.6.",
@@ -1272,13 +1272,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.7.6",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 633724,
       "downloadURL": "debs/TGExtra/com.choco.tgextra_227_1.7.6_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "1.7.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 635558,
           "downloadURL": "debs/TGExtra/com.choco.tgextra_227_1.7.6_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.7.6.",
@@ -1289,7 +1289,7 @@
         },
         {
           "version": "1.7.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 631066,
           "downloadURL": "debs/TGExtra/com.choco.tgextra_227_1.7.6_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.7.6.",
@@ -1300,7 +1300,7 @@
         },
         {
           "version": "1.7.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 633724,
           "downloadURL": "debs/TGExtra/com.choco.tgextra_227_1.7.6_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v1.7.6.",
@@ -1332,13 +1332,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/tweach.jpg",
       "tintColor": "848ef9",
       "version": "2.3.3",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 7298768,
       "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.3_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "2.3.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7296114,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.3.",
@@ -1349,7 +1349,7 @@
         },
         {
           "version": "2.3.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7295338,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.3.",
@@ -1360,7 +1360,7 @@
         },
         {
           "version": "2.3.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7298768,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.3.",
@@ -1371,7 +1371,7 @@
         },
         {
           "version": "2.3.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7300250,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.2.",
@@ -1382,7 +1382,7 @@
         },
         {
           "version": "2.3.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7305594,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.2.",
@@ -1393,7 +1393,7 @@
         },
         {
           "version": "2.3.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7294814,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.2.",
@@ -1404,7 +1404,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7299176,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -1415,7 +1415,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7299534,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -1426,7 +1426,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7289934,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -1437,7 +1437,7 @@
         },
         {
           "version": "2.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7287998,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.",
@@ -1448,7 +1448,7 @@
         },
         {
           "version": "2.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7286324,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.",
@@ -1459,7 +1459,7 @@
         },
         {
           "version": "2.3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7285264,
           "downloadURL": "debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.",
@@ -1491,13 +1491,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/yougroupsettings.jpg",
       "tintColor": "848ef9",
       "version": "1.0.10",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 5258,
       "downloadURL": "debs/yougroupsettings/yougroupsettings_1.0.10-arm.deb",
       "versions": [
         {
           "version": "1.0.10",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 5258,
           "downloadURL": "debs/yougroupsettings/yougroupsettings_1.0.10-arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.10.",
@@ -1529,13 +1529,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.3.0",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 162996,
       "downloadURL": "debs/youmod/dev.water888.youmod_1.3.0_iphoneos-arm.deb",
       "versions": [
         {
           "version": "1.3.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 162996,
           "downloadURL": "debs/youmod/dev.water888.youmod_1.3.0_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.0.",
@@ -1567,13 +1567,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.4.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 6254,
       "downloadURL": "debs/youmute/com.ps.youmute_1.4.1_iphoneos-arm.deb",
       "versions": [
         {
           "version": "1.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6254,
           "downloadURL": "debs/youmute/com.ps.youmute_1.4.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.4.1.",
@@ -1584,7 +1584,7 @@
         },
         {
           "version": "1.4.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6198,
           "downloadURL": "debs/youmute/youmute_1.4.0_arm.deb",
           "localizedDescription": "Cập nhật lên v1.4.0.",
@@ -1616,13 +1616,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.12.12",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 25332,
       "downloadURL": "debs/youpip/com.ps.youpip_1.12.12_iphoneos-arm64.deb",
       "versions": [
         {
           "version": "1.12.12",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 25610,
           "downloadURL": "debs/youpip/com.ps.youpip_1.12.12_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.12.12.",
@@ -1633,7 +1633,7 @@
         },
         {
           "version": "1.12.12",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 25332,
           "downloadURL": "debs/youpip/com.ps.youpip_1.12.12_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.12.12.",
@@ -1665,13 +1665,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.7.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 12772,
       "downloadURL": "debs/youspeed/com.ps.youspeed_1.7.1_iphoneos-arm64.deb",
       "versions": [
         {
           "version": "1.7.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 12926,
           "downloadURL": "debs/youspeed/com.ps.youspeed_1.7.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v1.7.1.",
@@ -1682,7 +1682,7 @@
         },
         {
           "version": "1.7.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 12772,
           "downloadURL": "debs/youspeed/com.ps.youspeed_1.7.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v1.7.1.",
@@ -1693,7 +1693,7 @@
         },
         {
           "version": "1.6.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 12130,
           "downloadURL": "debs/youspeed/youspeed_1.6.6_arm.deb",
           "localizedDescription": "Cập nhật lên v1.6.6.",
@@ -1725,13 +1725,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 3340,
       "downloadURL": "debs/youtubefix/youtubefix_1.0_arm.deb",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 3340,
           "downloadURL": "debs/youtubefix/youtubefix_1.0_arm.deb",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -1763,13 +1763,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "0.2.7",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 5042,
       "downloadURL": "debs/yt-native-share/me.jkhsjdhjs.youtube-native-share_0.2.7_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "0.2.7",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 10080,
           "downloadURL": "debs/yt-native-share/me.jkhsjdhjs.youtube-native-share_0.2.7_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v0.2.7.",
@@ -1780,7 +1780,7 @@
         },
         {
           "version": "0.2.7",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 5114,
           "downloadURL": "debs/yt-native-share/me.jkhsjdhjs.youtube-native-share_0.2.7_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v0.2.7.",
@@ -1791,7 +1791,7 @@
         },
         {
           "version": "0.2.7",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 5042,
           "downloadURL": "debs/yt-native-share/me.jkhsjdhjs.youtube-native-share_0.2.7_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v0.2.7.",
@@ -1823,13 +1823,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.7.19",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:06Z",
       "size": 5728,
       "downloadURL": "debs/YoutubeX/YoutubeX_1.7.19_arm.deb",
       "versions": [
         {
           "version": "1.7.19",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 5728,
           "downloadURL": "debs/YoutubeX/YoutubeX_1.7.19_arm.deb",
           "localizedDescription": "Cập nhật lên v1.7.19.",
@@ -1861,13 +1861,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/ytplus.jpg",
       "tintColor": "848ef9",
       "version": "5.2.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:07Z",
       "size": 7410936,
       "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "5.2.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 7420522,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v5.2.1.",
@@ -1878,7 +1878,7 @@
         },
         {
           "version": "5.2.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 7432926,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v5.2.1.",
@@ -1889,7 +1889,7 @@
         },
         {
           "version": "5.2.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 7410936,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v5.2.1.",
@@ -1900,7 +1900,7 @@
         },
         {
           "version": "5.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 7434188,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v5.2.",
@@ -1911,7 +1911,7 @@
         },
         {
           "version": "5.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 7438534,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v5.2.",
@@ -1922,7 +1922,7 @@
         },
         {
           "version": "5.2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 7434214,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v5.2.",
@@ -1933,7 +1933,7 @@
         },
         {
           "version": "5.2~b1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6041648,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v5.2~b1.",
@@ -1944,7 +1944,7 @@
         },
         {
           "version": "5.2~b1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6043940,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v5.2~b1.",
@@ -1955,7 +1955,7 @@
         },
         {
           "version": "5.2~b1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6046020,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v5.2~b1.",
@@ -1966,7 +1966,7 @@
         },
         {
           "version": "5.2~b2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6401056,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v5.2~b2.",
@@ -1977,7 +1977,7 @@
         },
         {
           "version": "5.2~b2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6394080,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b2_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v5.2~b2.",
@@ -1988,7 +1988,7 @@
         },
         {
           "version": "5.2~b2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6396588,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b2_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v5.2~b2.",
@@ -1999,7 +1999,7 @@
         },
         {
           "version": "5.2~b3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6398164,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b3_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v5.2~b3.",
@@ -2010,7 +2010,7 @@
         },
         {
           "version": "5.2~b3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6402780,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b3_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v5.2~b3.",
@@ -2021,7 +2021,7 @@
         },
         {
           "version": "5.2~b3",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6403028,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b3_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v5.2~b3.",
@@ -2032,7 +2032,7 @@
         },
         {
           "version": "5.2~b4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6411144,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b4_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v5.2~b4.",
@@ -2043,7 +2043,7 @@
         },
         {
           "version": "5.2~b4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6414442,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b4_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v5.2~b4.",
@@ -2054,7 +2054,7 @@
         },
         {
           "version": "5.2~b4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6413578,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_5.2~b4_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v5.2~b4.",
@@ -2065,7 +2065,7 @@
         },
         {
           "version": "6.0~b2",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 13689788,
           "downloadURL": "debs/ytplus/com.dvntm.ytlite_6.0.2_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v6.0~b2.",
@@ -2097,13 +2097,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/ytmu.jpg",
       "tintColor": "848ef9",
       "version": "2.4.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:07Z",
       "size": 6572062,
       "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4.1_iphoneos-arm64e.deb",
       "versions": [
         {
           "version": "2.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 6576778,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.4.1.",
@@ -2114,7 +2114,7 @@
         },
         {
           "version": "2.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6566710,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.4.1.",
@@ -2125,7 +2125,7 @@
         },
         {
           "version": "2.4.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6572062,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.4.1.",
@@ -2136,7 +2136,7 @@
         },
         {
           "version": "2.4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6573666,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.4.",
@@ -2147,7 +2147,7 @@
         },
         {
           "version": "2.4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6576970,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.4.",
@@ -2158,7 +2158,7 @@
         },
         {
           "version": "2.4",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 6563322,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.4_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.4.",
@@ -2169,7 +2169,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7456448,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.3.1_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -2180,7 +2180,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7456384,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.3.1_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -2191,7 +2191,7 @@
         },
         {
           "version": "2.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:06Z",
           "size": 7455378,
           "downloadURL": "debs/ytmu/com.ginsu.ytmusicultimate_2.3.1_iphoneos-arm64e.deb",
           "localizedDescription": "Cập nhật lên v2.3.1.",
@@ -2223,13 +2223,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "2.6.0",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:07Z",
       "size": 391502,
       "downloadURL": "debs/ytuhd/com.ps.ytuhd_2.6.0_iphoneos-arm64.deb",
       "versions": [
         {
           "version": "2.6.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 391984,
           "downloadURL": "debs/ytuhd/com.ps.ytuhd_2.6.0_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.6.0.",
@@ -2240,7 +2240,7 @@
         },
         {
           "version": "2.6.0",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 391502,
           "downloadURL": "debs/ytuhd/com.ps.ytuhd_2.6.0_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.6.0.",
@@ -2272,13 +2272,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.3.1",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:07Z",
       "size": 3272,
       "downloadURL": "debs/ytunshorts/ytunshorts_1.3.1_arm.deb",
       "versions": [
         {
           "version": "1.3.1",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 3272,
           "downloadURL": "debs/ytunshorts/ytunshorts_1.3.1_arm.deb",
           "localizedDescription": "Cập nhật lên v1.3.1.",
@@ -2310,13 +2310,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "2.3.6",
-      "versionDate": "2026-12-16T12:32:55Z",
+      "versionDate": "2026-12-17T00:21:07Z",
       "size": 16298,
       "downloadURL": "debs/ytvideooverlay/com.ps.ytvideooverlay_2.3.6_iphoneos-arm64.deb",
       "versions": [
         {
           "version": "2.3.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 16436,
           "downloadURL": "debs/ytvideooverlay/com.ps.ytvideooverlay_2.3.6_iphoneos-arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.6.",
@@ -2327,7 +2327,7 @@
         },
         {
           "version": "2.3.6",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 16298,
           "downloadURL": "debs/ytvideooverlay/com.ps.ytvideooverlay_2.3.6_iphoneos-arm64.deb",
           "localizedDescription": "Cập nhật lên v2.3.6.",
@@ -2338,7 +2338,7 @@
         },
         {
           "version": "2.3.5",
-          "date": "2026-12-16T12:32:55Z",
+          "date": "2026-12-17T00:21:07Z",
           "size": 16312,
           "downloadURL": "debs/ytvideooverlay/ytvideooverlay_2.3.5_arm.deb",
           "localizedDescription": "Cập nhật lên v2.3.5.",
