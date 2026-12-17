@@ -1,4 +1,4 @@
-# version: 1.2.0 | 2026-12-16 | bỏ docs/.tree_snapshot.json (mốc so sánh lấy từ git HEAD; chỉ tạo docs/info.md + CHANGELOG.md; thư mục rỗng không tính); GIỮ tổng kết theo năm. Bản dùng chung cho repo build + repo kho
+# version: 1.5.1 | 2026-12-17 | nhận LOGS_AUTHOR/LOGS_COMMIT_MSG (cho Logs.yaml) | trước đó 1.5.0 | 2026-12-16 | docs/tree.html: đồ thị tương tác (kéo nút, kéo nền, zoom 2 ngón, chạm nút làm nổi nhánh), bỏ tree.svg tĩnh | trước đó 1.3.0 | icon 🌲/🌿/🍃 | 1.2.0 | bỏ docs/.tree_snapshot.json (mốc so sánh lấy từ git HEAD); GIỮ tổng kết theo năm. Bản dùng chung cho repo build + repo kho
 # .github/scripts/logs.py
 import os
 import re
@@ -359,8 +359,9 @@ def build_changelog_entry(dir_diff):
     if not grouped and not has_dir_changes:
         return None
 
-    author = run("git log -1 --pretty=format:'%an'") or "GitHub Action"
-    msg = run("git log -1 --pretty=format:'%s'").replace("\n", " ").strip() or "(không có commit message)"
+    # LOGS_AUTHOR / LOGS_COMMIT_MSG: Logs.yaml (repo build) lùi HEAD một commit nên truyền sẵn thông tin commit vừa push
+    author = os.environ.get("LOGS_AUTHOR") or run("git log -1 --pretty=format:'%an'") or "GitHub Action"
+    msg = (os.environ.get("LOGS_COMMIT_MSG") or run("git log -1 --pretty=format:'%s'")).replace("\n", " ").strip() or "(không có commit message)"
     if len(msg) > 70:
         msg = msg[:67] + "..."
 
@@ -535,6 +536,10 @@ SUMMARY_EXTENSIONS = {
 }
 
 
+# Hình cây: 🌲 gốc → 🌿 cành (thư mục) → 🍃 lá (tệp). Muốn đổi biểu tượng chỉ sửa 3 dòng dưới.
+ICON_ROOT, ICON_DIR, ICON_FILE = "🌲", "🌿", "🍃"
+
+
 def generate_smart_tree(dir_path, prefix=""):
     try:
         entries = sorted(os.listdir(dir_path))
@@ -568,13 +573,13 @@ def generate_smart_tree(dir_path, prefix=""):
         connector = "└── " if is_last_item else "├── "
 
         if is_dir:
-            lines.append(f"{prefix}{connector}📂 {item}/")
+            lines.append(f"{prefix}{connector}{ICON_DIR} {item}/")
             new_prefix = prefix + ("    " if is_last_item else "│   ")
             subtree = generate_smart_tree(os.path.join(dir_path, item), new_prefix)
             if subtree:
                 lines.append(subtree)
         else:
-            lines.append(f"{prefix}{connector}{item}")
+            lines.append(f"{prefix}{connector}{ICON_FILE} {item}")
 
     if summary_parts:
         connector = "└── "
@@ -582,6 +587,160 @@ def generate_smart_tree(dir_path, prefix=""):
         lines.append(f"{prefix}{connector}{summary_str}")
 
     return "\n".join([l for l in lines if l.strip()])
+
+
+# ==========================================
+# ĐỒ THỊ TƯƠNG TÁC docs/tree.html (kéo nút, kéo nền, zoom 2 ngón, chạm nút để làm nổi nhánh)
+# ==========================================
+GRAPH_MAX_DEPTH = 3          # số cấp thư mục tối đa được vẽ thành nút
+GRAPH_RADII = [0, 105, 190, 262]
+GRAPH_GROUPS = [             # (nhóm, màu, các đuôi tệp)
+    ("code", "#4f9a3a", {".py", ".yaml", ".yml", ".sh", ".js", ".html", ".css", ".x", ".xm", ".m", ".h"}),
+    ("ipa", "#3b82c4", {".ipa", ".cyan"}),
+    ("deb", "#d99a1f", {".deb", ".dylib", ".zip"}),
+    ("md", "#c4553b", {".md"}),
+    ("data", "#8e8e8e", {".json", ".txt", ".plist", ".csv"}),
+]
+GRAPH_OTHER = ("khác", "#9b6bd1")
+
+
+def _graph_group(name):
+    ext = os.path.splitext(name.lower())[1]
+    for g, color, exts in GRAPH_GROUPS:
+        if ext in exts:
+            return g, color
+    return GRAPH_OTHER
+
+
+def _graph_scan(path, depth):
+    """Trả về nút {name, dirs, groups{g:[color,count]}}; quá cấp thì gộp tệp của cả nhánh vào nút cuối."""
+    node = {"name": os.path.basename(os.path.abspath(path)) if depth else "Root",
+            "dirs": [], "groups": {}}
+    try:
+        entries = sorted(os.listdir(path))
+    except OSError:
+        return node
+    for e in entries:
+        if e in EXCLUDE_DIRS:
+            continue
+        full = os.path.join(path, e)
+        if os.path.isdir(full):
+            if depth < GRAPH_MAX_DEPTH:
+                node["dirs"].append(_graph_scan(full, depth + 1))
+            else:
+                sub = _graph_scan(full, depth + 1)
+                _graph_merge(node, sub)
+        else:
+            g, color = _graph_group(e)
+            node["groups"].setdefault(g, [color, 0])[1] += 1
+    return node
+
+
+def _graph_merge(node, sub):
+    for g, (color, n) in sub["groups"].items():
+        node["groups"].setdefault(g, [color, 0])[1] += n
+    for d in sub["dirs"]:
+        _graph_merge(node, d)
+
+
+def _graph_flatten(node, parent, path, depth, nodes):
+    """Làm phẳng cây thành danh sách nút (thư mục + chấm tệp) cho trang HTML."""
+    i = len(nodes)
+    full = (path + "/" + node["name"]) if depth else "Root"
+    nodes.append({"id": i, "p": parent, "k": "dir", "name": node["name"], "path": full, "d": depth})
+    total = sum(n for _, n in node["groups"].values())
+    for g, (color, n) in sorted(node["groups"].items(), key=lambda kv: -kv[1][1])[:6]:
+        nodes.append({"id": len(nodes), "p": i, "k": "leaf", "name": str(n), "g": g, "c": color, "n": n, "path": full})
+    for d in node["dirs"]:
+        total += _graph_flatten(d, i, full if depth else "", depth + 1, nodes)
+    nodes[i]["total"] = total
+    return total
+
+
+GRAPH_HTML = r"""<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Đồ thị cấu trúc hệ thống</title>
+<style>
+html,body{margin:0;height:100%;background:#1c1c1e;color:#e5e5e7;font:13px -apple-system,system-ui,sans-serif;overflow:hidden}
+svg{width:100%;height:100%;touch-action:none;display:block;user-select:none;-webkit-user-select:none}
+#top{position:fixed;top:10px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
+#leg span{display:inline-block;margin:0 10px 4px 0}#leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+button{pointer-events:auto;background:#2c2c2e;color:#5ea0ff;border:1px solid #3b82f6;border-radius:8px;padding:6px 10px;font-size:12px}
+#info{position:fixed;left:12px;right:12px;bottom:14px;background:#2c2c2e;border-radius:12px;padding:10px 12px;display:none;line-height:1.5}
+.dim{opacity:.12}text{pointer-events:none}
+</style></head><body>
+<svg id="s"><g id="v"><g id="L"></g><g id="N"></g></g></svg>
+<div id="top"><div id="leg">__LEGEND__</div><button id="re">Sắp xếp lại</button></div>
+<div id="info"></div>
+<div style="position:fixed;right:12px;bottom:4px;font-size:10px;color:#777" id="ts">__TIME__</div>
+<script>
+const D=__DATA__,NS="http://www.w3.org/2000/svg",svg=document.getElementById("s"),V=document.getElementById("v"),
+LG=document.getElementById("L"),NG=document.getElementById("N"),info=document.getElementById("info");
+let W=innerWidth,H=innerHeight,tx=W/2,ty=H/2,k=Math.min(1,W/520),alpha=1;
+const nodes=D.map((n,i)=>{const a=Math.random()*6.283,r=60*(n.d||1)+Math.random()*30;
+ return Object.assign(n,{x:r*Math.cos(a),y:r*Math.sin(a),vx:0,vy:0,r:n.k==="leaf"?8:(n.id===0?30:27)})});
+nodes[0].x=nodes[0].y=0;
+const kids=nodes.map(()=>[]);nodes.forEach(n=>{if(n.p!==null&&n.p!==undefined)kids[n.p].push(n.id)});
+function mk(t,a){const e=document.createElementNS(NS,t);for(const q in a)e.setAttribute(q,a[q]);return e}
+nodes.forEach(n=>{if(n.p===null||n.p===undefined)return;n.line=mk("line",{stroke:n.k==="leaf"?n.c:"#3b82f6","stroke-opacity":.5,"stroke-width":1.5});LG.appendChild(n.line)});
+nodes.forEach((n,i)=>{const g=mk("g",{"data-i":i});
+ if(n.k==="leaf"){g.appendChild(mk("circle",{r:n.r,fill:n.c}));const t=mk("text",{y:-12,"text-anchor":"middle","font-size":11,fill:"#d0d0d0"});t.textContent=n.name;g.appendChild(t)}
+ else{const root=n.id===0;g.appendChild(mk("circle",{r:n.r,fill:root?"#3b82f6":"#1c1c1e",stroke:"#3b82f6","stroke-width":2}));
+  const t=mk("text",{y:4,"text-anchor":"middle","font-size":11,"font-weight":600,fill:root?"#fff":"#5ea0ff"});t.textContent=n.name.length>9?n.name.slice(0,8)+"…":n.name;g.appendChild(t)}
+ n.el=g;NG.appendChild(g)});
+function tick(){
+ const N=nodes.length;
+ for(let i=0;i<N;i++){const a=nodes[i];for(let j=i+1;j<N;j++){const b=nodes[j];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy+.01;
+  if(d2>90000)continue;const f=(a.k==="leaf"||b.k==="leaf"?900:3200)/d2,d=Math.sqrt(d2);dx=dx/d*f;dy=dy/d*f;a.vx+=dx;a.vy+=dy;b.vx-=dx;b.vy-=dy}}
+ for(const n of nodes){if(n.p===null||n.p===undefined)continue;const p=nodes[n.p],rest=n.k==="leaf"?42:95;
+  let dx=n.x-p.x,dy=n.y-p.y,d=Math.sqrt(dx*dx+dy*dy)||1,f=(d-rest)*.04;dx=dx/d*f;dy=dy/d*f;n.vx-=dx;n.vy-=dy;p.vx+=dx;p.vy+=dy}
+ for(const n of nodes){n.vx-=n.x*.004;n.vy-=n.y*.004;if(n.fixed){n.vx=n.vy=0;continue}
+  n.vx*=.82;n.vy*=.82;n.x+=n.vx*alpha;n.y+=n.vy*alpha}
+ nodes[0].x*=.9;nodes[0].y*=.9;
+ for(const n of nodes){n.el.setAttribute("transform","translate("+n.x.toFixed(1)+","+n.y.toFixed(1)+")");
+  if(n.line){const p=nodes[n.p];n.line.setAttribute("x1",p.x);n.line.setAttribute("y1",p.y);n.line.setAttribute("x2",n.x);n.line.setAttribute("y2",n.y)}}
+ alpha=Math.max(.05,alpha*.985);requestAnimationFrame(tick)}
+function view(){V.setAttribute("transform","translate("+tx+","+ty+") scale("+k+")")}
+function w2(e){const r=svg.getBoundingClientRect();return{x:(e.clientX-r.left-tx)/k,y:(e.clientY-r.top-ty)/k}}
+function zoom(f,cx,cy){const nk=Math.min(4,Math.max(.25,k*f));tx=cx-(cx-tx)*nk/k;ty=cy-(cy-ty)*nk/k;k=nk;view()}
+const pts=new Map();let drag=null,down=null,moved=0,pd=0;
+svg.addEventListener("pointerdown",e=>{svg.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pts.size===1){const t=e.target.closest("[data-i]");down=drag=t?nodes[+t.dataset.i]:null;moved=0;alpha=Math.max(alpha,.4)}
+ else{drag=null;down=null;moved=99;const v=[...pts.values()];pd=Math.hypot(v[0].x-v[1].x,v[0].y-v[1].y)}});
+svg.addEventListener("pointermove",e=>{const o=pts.get(e.pointerId);if(!o)return;const dx=e.clientX-o.x,dy=e.clientY-o.y;o.x=e.clientX;o.y=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);
+ if(pts.size===2){const v=[...pts.values()],d=Math.hypot(v[0].x-v[1].x,v[0].y-v[1].y);if(pd)zoom(d/pd,(v[0].x+v[1].x)/2,(v[0].y+v[1].y)/2);pd=d}
+ else if(drag){const q=w2(e);drag.x=q.x;drag.y=q.y;drag.fixed=true;alpha=.6}
+ else{tx+=dx;ty+=dy;view()}});
+function up(e){pts.delete(e.pointerId);if(drag)drag.fixed=false;
+ if(pts.size===0){if(moved<8){down?pick(down):pick(null)}drag=down=null;pd=0}}
+svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+svg.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY<0?1.12:.89,e.clientX,e.clientY)},{passive:false});
+function pick(n){
+ if(!n){nodes.forEach(m=>m.el.classList.remove("dim"));LG.classList.remove("dim");info.style.display="none";return}
+ const on=new Set();let c=n;while(c){on.add(c.id);c=c.p===null||c.p===undefined?null:nodes[c.p]}
+ (function dn(i){on.add(i);kids[i].forEach(dn)})(n.id);
+ nodes.forEach(m=>m.el.classList.toggle("dim",!on.has(m.id)));
+ const g=kids[n.id].map(i=>nodes[i]).filter(m=>m.k==="leaf").map(m=>m.g+" "+m.n).join(" · ");
+ info.innerHTML=n.k==="leaf"?"<b>"+n.path+"</b><br>"+n.g+": "+n.n+" tệp":"<b>"+n.path+"</b><br>"+n.total+" tệp"+(g?" · trực tiếp: "+g:"");
+ info.style.display="block"}
+document.getElementById("re").onclick=()=>{nodes.forEach(n=>{const a=Math.random()*6.283,r=60*(n.d||1)+Math.random()*30;n.x=r*Math.cos(a);n.y=r*Math.sin(a)});tx=W/2;ty=H/2;k=Math.min(1,W/520);view();alpha=1;pick(null)};
+addEventListener("resize",()=>{W=innerWidth;H=innerHeight});
+view();tick();
+</script></body></html>
+"""
+
+
+def generate_graph_html():
+    nodes = []
+    _graph_flatten(_graph_scan(".", 0), None, "", 0, nodes)
+    legend = "".join(f'<span><i style="background:{c}"></i>{g}</span>'
+                     for g, c, _ in GRAPH_GROUPS + [(GRAPH_OTHER[0], GRAPH_OTHER[1], None)])
+    html = (GRAPH_HTML.replace("__DATA__", json.dumps(nodes, ensure_ascii=False).replace("</", "<\\/"))
+            .replace("__LEGEND__", legend)
+            .replace("__TIME__", now_hanoi().strftime("%d/%m/%Y %H:%M")))
+    with open("docs/tree.html", "w", encoding="utf-8") as f:
+        f.write(html)
 
 
 def build_recent_dir_changes_note(dir_diff):
@@ -610,10 +769,13 @@ def generate_tree(dir_diff):
 
         f.write("# 📂 CẤU TRÚC HỆ THỐNG\n")
         f.write(f"⏱️ *Cập nhật tự động lúc: {time_str} (Giờ Hà Nội)*\n\n")
+        f.write(f"*{ICON_ROOT} gốc · {ICON_DIR} thư mục (cành) · {ICON_FILE} tệp (lá)*\n\n")
         f.write(build_recent_dir_changes_note(dir_diff))
-        f.write("```text\n🗺️ Root/\n")
+        f.write("🕸️ **[Mở đồ thị tương tác](tree.html)** *(mở qua GitHub Pages mới kéo/zoom được)*\n\n")
+        f.write("<details><summary>Xem dạng cây chữ</summary>\n\n")
+        f.write(f"```text\n{ICON_ROOT} Root/\n")
         f.write(tree_content)
-        f.write("\n```\n")
+        f.write("\n```\n\n</details>\n")
 
 
 # ==========================================
@@ -633,12 +795,16 @@ def main():
     # 1) Changelog trước (đọc working tree hiện tại, trước khi commit)
     generate_changelog(dir_diff)
 
+    # 1b) Đồ thị tương tác docs/tree.html
+    generate_graph_html()
+
     # 2) Cây thư mục sau (chụp lại trạng thái mới nhất, gồm cả CHANGELOG.md)
     generate_tree(dir_diff)
 
     # 3) Dọn file snapshot cũ (không còn dùng — mốc so sánh nay là commit HEAD)
-    if os.path.exists(LEGACY_SNAPSHOT):
-        os.remove(LEGACY_SNAPSHOT)
+    for legacy in (LEGACY_SNAPSHOT, "docs/tree.svg"):
+        if os.path.exists(legacy):
+            os.remove(legacy)
 
 
 if __name__ == "__main__":

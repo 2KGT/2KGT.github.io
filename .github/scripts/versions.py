@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-# version: 1.1.0 | 2026-12-16 | thêm --stamp: tự gán version (patch+1 / 1.0.0 nếu chưa có) và ngày cho file vừa sửa; nhận cả .yaml + core/*.py (dùng chung 2 repo) | trước đó 1.0.0: tự dựng VERSIONS.md từ dòng version trong file + git log; cảnh báo quên tăng số
+# version: 1.2.0 | 2026-12-17 | VERSIONS.md chuyển từ .github/ sang docs/ (gom file tự sinh về một chỗ) | trước đó 1.1.0 | 2026-12-16 | thêm --stamp: tự gán version (patch+1 / 1.0.0 nếu chưa có) và ngày cho file vừa sửa; nhận cả .yaml + core/*.py (dùng chung 2 repo) | trước đó 1.0.0: tự dựng VERSIONS.md từ dòng version trong file + git log; cảnh báo quên tăng số
 # .github/scripts/versions.py
 """
 TỰ ĐỘNG HOÁ VERSIONS.md
 
-  python3 .github/scripts/versions.py                 dựng lại .github/VERSIONS.md
+  python3 .github/scripts/versions.py                 dựng lại docs/VERSIONS.md
   python3 .github/scripts/versions.py --check A B     cảnh báo file đã sửa (A..B) mà chưa tăng số version
   python3 .github/scripts/versions.py --stamp A B     TỰ GÁN version + ngày cho file đã sửa (A..B):
                                                       chưa có dòng version → 1.0.0 · sửa mà số không đổi → patch+1 ·
@@ -25,9 +25,9 @@ import re
 import subprocess
 import sys
 
-__version__ = "1.1.0"
+__version__ = "1.2.0"
 
-OUTPUT = os.path.join(".github", "VERSIONS.md")
+OUTPUT = os.path.join("docs", "VERSIONS.md")
 PATTERNS = [".github/workflows/*.yml", ".github/workflows/*.yaml", ".github/scripts/*.py",
             ".github/scripts/modules/*.py", ".github/scripts/core/*.py", ".github/*.json"]
 RE_LINE = re.compile(r"^(?:#|<!--)\s*version:\s*(\d+\.\d+\.\d+)\s*(?:\|\s*(\d{4}-\d{2}-\d{2}))?\s*(?:\|\s*(.*?))?\s*(?:-->)?\s*$")
