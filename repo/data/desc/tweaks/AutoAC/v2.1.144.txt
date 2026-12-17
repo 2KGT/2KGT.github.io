@@ -1,0 +1,10 @@
+AutoAC v2.1.144
+
+✨ Tính năng mới
+- Add files via upload
+
+📌 Hỗ trợ tốt nhất: YouTube 21.46.3
+🧩 Hệ sinh thái: Dylib (inject / sideload) · Rootful (iphoneos-arm) · Rootless (iphoneos-arm64)
+🔗 Tích hợp: YouTube X, NoYTPremium
+✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)
+🗓️ Phát hành: 29/11/2026

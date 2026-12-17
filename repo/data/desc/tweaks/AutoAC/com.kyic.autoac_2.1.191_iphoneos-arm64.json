@@ -1,0 +1,175 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.png",
+  "class": "DepictionTabView",
+  "tintColor": "#F77686",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "useBottomMargin": false,
+          "title": "AutoAC",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "Được tổng hợp by Kyic Store."
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Có gì mới ở v2.1.191",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "Cập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5\n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Hook ổn định (13/22 đã khớp)"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot0",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_1.jpeg"
+            },
+            {
+              "accessibilityText": "Screenshot1",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_2.jpeg"
+            },
+            {
+              "accessibilityText": "Screenshot2",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_3.jpeg"
+            },
+            {
+              "accessibilityText": "Screenshot3",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_4.jpeg"
+            },
+            {
+              "accessibilityText": "Screenshot4",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_5.jpeg"
+            },
+            {
+              "accessibilityText": "Screenshot5",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_6.jpeg"
+            }
+          ],
+          "itemSize": "{160, 275.41333333333336}",
+          "itemCornerRadius": 6
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Loại tệp",
+          "text": "Deb · Rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Nhà phát triển",
+          "text": "Kyic storage"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "2.1.191"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kiến trúc",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kích cỡ",
+          "text": "522 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phát hành",
+          "text": "17/12/2026"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Định danh",
+          "text": "com.kyic.autoac"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Yêu cầu quyền",
+          "text": "Không yêu cầu quyền đặc biệt"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version 2.1.191",
+          "text": "Lịch sử cập nhật"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "### v2.1.191 (hiện tại)\nCập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.155\nCập nhật lên v2.1.155.\n\n📌 Hỗ trợ: YouTube 21.46.3  \n🧩 Bản dựng: Dylib · Rootful · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.144\n**✨ Mới**\n- Add files via upload\n\n📌 Hỗ trợ: YouTube 21.46.3  \n🧩 Bản dựng: Dylib · Rootful · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.91\n**✨ Mới**\n- Hỗ trợ YouTube 21.83.3 tốt nhất\n\n📌 Hỗ trợ: YouTube 21.45.4  \n🧩 Bản dựng: Dylib · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Support",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "KÊNH HỖ TRỢ CHÍNH THỨC",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "📢 Telegram Channel",
+          "action": "https://t.me/+uhoygGN-1Gc4NzZl"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "💬 Telegram Group",
+          "action": "https://t.me/kyicchat"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "🎮 Discord Server",
+          "action": "https://discord.gg/qUXBQFYa"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "☕ Ủng hộ qua PayPal",
+          "action": "https://www.paypal.me/225668"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Origin: Kyic Premium Store
+Label: Kyic
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Kho tài nguyên ứng dụng của Kyic Premium Store.
+Date: Thu, 17 Dec 2026 22:14:13 UTC
+MD5Sum:
+ 5ac3f43a40b7b7b0d8f8751b1ef2bc2b    92026 Packages
+ e5d2cea300a49f1bb70a856fb73387ee    15934 Packages.gz
+ e2a0e75b53112c6d6b803f3f95a48eec    14334 Packages.bz2
+ cef8187f0f772513f4ae61f58e7ec5ca    14048 Packages.xz
+SHA256:
+ 01f711e3abffaa80dce3da9e1a4284eec0a4b42526e17f9d629b176da471c43b    92026 Packages
+ 3cd29cb0e76e0508bfd18146031613a92da353d89d2f2b14dad00a16615b6749    15934 Packages.gz
+ b35fdf175ae20430215f0db5d57f5b6624bb8972b24dc9a915a02bda7ff174a5    14334 Packages.bz2
+ 47b04f836c5c9c1a45a6a2590299eed50fa79b71144bb990c90aa87d97c33a97    14048 Packages.xz

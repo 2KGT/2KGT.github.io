@@ -1,0 +1,173 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.png",
+  "class": "DepictionTabView",
+  "tintColor": "#F77686",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "useBottomMargin": false,
+          "title": "bilibili",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "BiliBili - HD Anime, Videos iGMM Cheats by tien0246 for iOSGods.com!"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot0",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_1.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot1",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_2.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot2",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_3.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot3",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_4.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot4",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_5.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot5",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_6.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot6",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_7.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot7",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_8.jpg"
+            },
+            {
+              "accessibilityText": "Screenshot8",
+              "url": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/BiliBili/BiliBili_9.jpg"
+            }
+          ],
+          "itemSize": "{160, 275.41333333333336}",
+          "itemCornerRadius": 6
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Loại tệp",
+          "text": "Deb · Rootful"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Nhà phát triển",
+          "text": "tien0246"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "3.3.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kiến trúc",
+          "text": "iphoneos-arm"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kích cỡ",
+          "text": "3,2 MB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phát hành",
+          "text": "17/12/2026"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Định danh",
+          "text": "iOSGods.com.doantien.bilibili"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Yêu cầu quyền",
+          "text": "Không yêu cầu quyền đặc biệt"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version 3.3.0",
+          "text": "Lịch sử cập nhật"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "### v3.3.0\nCập nhật phiên bản v3.3.0 từ Kyic Store."
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Support",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "KÊNH HỖ TRỢ CHÍNH THỨC",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "📢 Telegram Channel",
+          "action": "https://t.me/+uhoygGN-1Gc4NzZl"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "💬 Telegram Group",
+          "action": "https://t.me/kyicchat"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "🎮 Discord Server",
+          "action": "https://discord.gg/qUXBQFYa"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "☕ Ủng hộ qua PayPal",
+          "action": "https://www.paypal.me/225668"
+        }
+      ]
+    }
+  ]
+}

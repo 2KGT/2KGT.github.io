@@ -1,0 +1,58 @@
+{
+  "name": "Autoac",
+  "bundle": "com.kyic.autoac",
+  "version": "2.1.191",
+  "architecture": "iphoneos",
+  "author": "Kyic storage",
+  "fileType": "Dylib",
+  "details": [
+    {
+      "label": "Loại tệp",
+      "value": "Dylib"
+    },
+    {
+      "label": "Nhà phát triển",
+      "value": "Kyic storage"
+    },
+    {
+      "label": "Phiên bản",
+      "value": "2.1.191"
+    },
+    {
+      "label": "Kiến trúc",
+      "value": "iphoneos"
+    },
+    {
+      "label": "Kích cỡ",
+      "value": "2,2 MB"
+    },
+    {
+      "label": "Phát hành",
+      "value": "17/12/2026"
+    },
+    {
+      "label": "Định danh",
+      "value": "com.kyic.autoac"
+    }
+  ],
+  "description": "Tinh chỉnh Autoac từ Kyic storage.",
+  "changelog": "### v2.1.191 (hiện tại)\nCập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)",
+  "icon": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png",
+  "banner": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.png",
+  "video": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+  "screenshots": [
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_1.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_2.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_3.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_4.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_5.jpeg",
+    "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_6.jpeg"
+  ],
+  "size": 2291728,
+  "md5": "61321cc1e925f76d6c757dc20166a2c4",
+  "sha1": "a69e3492755da22125727867bc09fe25dc9badec",
+  "sha256": "b695024a90b41505ba339a6ef4bc948367eb1df681c2d5e911317176ab92e853",
+  "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.191/com.kyic.autoac_2.1.191_iphoneos.dylib",
+  "versionDate": "2026-12-17T00:29:52Z",
+  "generated_at": "2026-12-17T22:21:54Z"
+}

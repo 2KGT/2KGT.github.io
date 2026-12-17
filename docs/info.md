@@ -1,0 +1,24 @@
+# 📂 Cấu trúc hệ thống
+
+> ⏱️ Cập nhật **18/12/2026 05:22** (giờ Hà Nội) · 📁 **150** thư mục · 📄 **796** tệp
+>
+> 🕸️ **[Mở đồ thị tương tác](https://2kgt.github.io/docs/tree.html)**
+
+```text
+🌲 Root/  8 tệp · không đuôi .html .md +1
+├── 📁 .github/
+│   ├── 📁 ISSUE_TEMPLATE/  5 tệp · .yml
+│   ├── 📁 scripts/  15 tệp · .py  ▸1
+│   └── 📁 workflows/  1 tệp · .yaml
+├── 📁 FAQs/  2 tệp · .md
+├── 📁 repo/  11 tệp · .json không đuôi .bz2 +5
+│   ├── 📁 apps/  ▸8
+│   ├── 📁 data/  ▸5
+│   ├── 📁 debs/  ▸30
+│   ├── 📁 dylibs/  1 tệp · không đuôi  ▸1
+│   └── 📁 html/  11 tệp · .html không đuôi
+└── 📁 supabase/  1 tệp · không đuôi
+    └── 📁 functions/  1 tệp · không đuôi  ▸3
+```
+
+<sub>📁 thư mục, mỗi dòng ghi số tệp + loại tệp · ▸N = còn N thư mục con, mở từng nhánh trong đồ thị. Link đồ thị phải mở bằng GitHub Pages (mở file trên github.com chỉ thấy mã).</sub>
