@@ -6,6 +6,18 @@
 
 | Tiêu đề | Nội dung |
 |---|---|
+| ⏱️ Time | 25/12/2026 09:34 |
+| 👤 Author | 2K |
+| 💬 Commit | Add files via upload |
+| 📊 Overview | 19 file · 0 thư mục thay đổi |
+| 🛠️ Các thay đổi | <details><summary>✏️ Sửa (19)</summary><br>`repo/Packages`<br>`repo/Packages.bz2`<br>`repo/Packages.gz`<br>`repo/Packages.xz`<br>`repo/Release`<br>`repo/apps.json`<br>`repo/data/desc/dylibs/FixIpa/FixIpa.json`<br>`repo/data/desc/dylibs/LoadControl/LoadControl.json`<br>`repo/data/desc/dylibs/SideloadFixerLol/sideloadFixerLol.json`<br>`repo/data/desc/dylibs/SideloadKeychainFix/sideloadKeychainFix.json`<br>`repo/data/desc/dylibs/Sideloadbypass1/Sideloadbypass1.json`<br>`repo/data/desc/dylibs/Sideloadbypass2/Sideloadbypass2.json`<br>`repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.141_iphoneos-arm64.html`<br>`repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.141_iphoneos-arm64.json`<br>`repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.142_iphoneos-arm64.html`<br>`repo/data/desc/tweaks/autoac/com.kyic.autoac_2.1.142_iphoneos-arm64.json`<br>`repo/data/desc/wiki/wikidylibs.json`<br>`repo/debs.json`<br>`repo/dylibs.json`</details> |
+| ❓ Nguyên nhân | Hệ thống tự động kích hoạt khi có push lên nhánh main · Cập nhật mô tả ứng dụng (depiction) · Commit: Add files via upload |
+| 🎯 Kết quả | ✅ Hoàn tất<br><br>📄 File (19): ✏️ Sửa 19 |
+
+---
+
+| Tiêu đề | Nội dung |
+|---|---|
 | ⏱️ Time | 25/12/2026 08:52 |
 | 👤 Author | GitHub Action |
 | 💬 Commit | 🚀 Auto Sync: 17 apps, 112 tweaks | 25/12/2026 01:23 [skip ci] |
