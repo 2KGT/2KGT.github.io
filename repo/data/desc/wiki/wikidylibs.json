@@ -139,6 +139,34 @@
       "Permissions": {},
       "is_cloud": true
     },
+    "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.205/com.kyic.autoac_2.1.205_iphoneos.dylib": {
+      "Package": "com.kyic.autoac",
+      "Name": "Autoac",
+      "Version": "2.1.205",
+      "Architecture": "iphoneos",
+      "Section": "Tweaks",
+      "Author": "Kyic storage",
+      "Description": "Tinh chỉnh Autoac từ Kyic storage.",
+      "Icon": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png",
+      "Banner": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.png",
+      "Video": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
+      "Screenshots": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_1.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_2.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_3.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_4.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_5.jpeg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/autoac/AutoAC_6.jpeg"
+      ],
+      "Size": 2890080,
+      "MD5": "af86dab002abbbf2f156f2bf984a11a8",
+      "SHA1": "d397a7eb03382980e0191423e860cf2c7f23f4eb",
+      "SHA256": "429aa016953273d3b4d70162d9df715b91ea238f20e93eb25c111a89cb90b788",
+      "Dylib_File": "com.kyic.autoac_2.1.205_iphoneos.dylib",
+      "VersionDate": "2026-12-25T01:21:42Z",
+      "Permissions": {},
+      "is_cloud": true
+    },
     "https://2kgt.github.io/repo/dylibs/autoCat/com.kyic.autocat_1.3.1_iphoneos-arm.dylib": {
       "Package": "com.kyic.autocat",
       "Name": "Autocat",
@@ -310,7 +338,7 @@
       "SHA1": "efbe251f7386428c700ce02e8018a3b7212e52fb",
       "SHA256": "7cadeeaf5880a2b3bf5e3bb40bd99e609f18eb62ddf5a1b889a0bea14eee9421",
       "Dylib_File": "FixIpa.dylib",
-      "VersionDate": "2026-12-17T22:21:08Z",
+      "VersionDate": "2026-12-25T01:22:20Z",
       "Permissions": {}
     },
     "https://2kgt.github.io/repo/dylibs/Ghi âm tắt màn/Ghi âm tắt màn.dylib": {
@@ -466,7 +494,7 @@
       "SHA1": "79406a163bd4e82efa9abc04526391efc79aa20a",
       "SHA256": "8cd82906478fd3911167d315e3fa779e6314b8481f04c446431ae99559e6772c",
       "Dylib_File": "LoadControl.dylib",
-      "VersionDate": "2026-12-17T22:21:08Z",
+      "VersionDate": "2026-12-25T01:22:20Z",
       "Permissions": {}
     },
     "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadFixerLol.dylib": {
@@ -495,7 +523,7 @@
       "SHA1": "7f502740e81b28e9c9ba6ae7727a5273c68f282c",
       "SHA256": "d6deb84a6694ab03819b0f1392886bd962c2f6a72ed0dc36e497dd1a8a3e35f5",
       "Dylib_File": "sideloadFixerLol.dylib",
-      "VersionDate": "2026-12-17T22:21:08Z",
+      "VersionDate": "2026-12-25T01:22:20Z",
       "Permissions": {}
     },
     "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadKeychainFix.dylib": {
@@ -524,7 +552,7 @@
       "SHA1": "5df085b6d5a90dd8fe0e0b392a248e8c96443ca8",
       "SHA256": "f8d81929c4de5799c9f5cb5b3e7d7410a7374224bef63afe88128f66fc351d79",
       "Dylib_File": "sideloadKeychainFix.dylib",
-      "VersionDate": "2026-12-17T22:21:08Z",
+      "VersionDate": "2026-12-25T01:22:20Z",
       "Permissions": {}
     },
     "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass1.dylib": {
@@ -553,7 +581,7 @@
       "SHA1": "4253c87eb483f492e3a5943b090da98591339d79",
       "SHA256": "6d67f34b3e0732ad4038c562396b919830817906fa8fc2de6dbe0ebb8c3ee10e",
       "Dylib_File": "Sideloadbypass1.dylib",
-      "VersionDate": "2026-12-17T22:21:08Z",
+      "VersionDate": "2026-12-25T01:22:20Z",
       "Permissions": {}
     },
     "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass2.dylib": {
@@ -582,7 +610,7 @@
       "SHA1": "c5316abdb891956432b71bfe9c7af002f53a2190",
       "SHA256": "d1c1aec58ae153e573353259c6084cc95aa2d5e7c90738f7c781b27a371f0740",
       "Dylib_File": "Sideloadbypass2.dylib",
-      "VersionDate": "2026-12-17T22:21:08Z",
+      "VersionDate": "2026-12-25T01:22:20Z",
       "Permissions": {}
     },
     "https://2kgt.github.io/repo/dylibs/X-Plugins/TWIGalaxy.dylib": {
@@ -673,5 +701,5 @@
       "Permissions": {}
     }
   },
-  "generated_at": "2026-12-17T22:21:54Z"
+  "generated_at": "2026-12-25T01:23:12Z"
 }

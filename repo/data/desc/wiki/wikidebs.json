@@ -2340,6 +2340,48 @@
       "Depiction": "https://2kgt.github.io/",
       "SileoDepiction": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/debs.json",
       "Installed-Size": "2384"
+    },
+    "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.205/com.kyic.autoac_2.1.205_iphoneos-arm.deb": {
+      "Package": "com.kyic.autoac",
+      "Name": "AutoAC",
+      "Version": "2.1.205",
+      "Description": "AutoAC (long press + logo YouTube)\n\n━━ Cập nhật tự động ━━\nAutoAC v2.1.205 — 25/12/2026\n\n✨ Tính năng mới\n• Add files via upload\n\n📌 Hỗ trợ tốt nhất: YouTube 21.51.1\n🧩 Hệ sinh thái: Rootful (iphoneos-arm)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 25/12/2026",
+      "Author": "Kyic",
+      "Section": "Tweaks",
+      "Architecture": "iphoneos-arm",
+      "Depends": "mobilesubstrate",
+      "Maintainer": "Kyic",
+      "Depiction": "https://2kgt.github.io/",
+      "SileoDepiction": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/debs.json",
+      "Installed-Size": "2980"
+    },
+    "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.205/com.kyic.autoac_2.1.205_iphoneos-arm64.deb": {
+      "Package": "com.kyic.autoac",
+      "Name": "AutoAC",
+      "Version": "2.1.205",
+      "Description": "AutoAC (long press + logo YouTube)\n\n━━ Cập nhật tự động ━━\nAutoAC v2.1.205 — 25/12/2026\n\n✨ Tính năng mới\n• Add files via upload\n\n📌 Hỗ trợ tốt nhất: YouTube 21.51.1\n🧩 Hệ sinh thái: Rootless (iphoneos-arm64)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 25/12/2026",
+      "Author": "Kyic",
+      "Section": "Tweaks",
+      "Architecture": "iphoneos-arm64",
+      "Depends": "mobilesubstrate",
+      "Maintainer": "Kyic",
+      "Depiction": "https://2kgt.github.io/",
+      "SileoDepiction": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/debs.json",
+      "Installed-Size": "2980"
+    },
+    "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.205/com.kyic.autoac_2.1.205_iphoneos-arm64e.deb": {
+      "Package": "com.kyic.autoac",
+      "Name": "AutoAC",
+      "Version": "2.1.205",
+      "Description": "AutoAC (long press + logo YouTube)\n\n━━ Cập nhật tự động ━━\nAutoAC v2.1.205 — 25/12/2026\n\n✨ Tính năng mới\n• Add files via upload\n\n📌 Hỗ trợ tốt nhất: YouTube 21.51.1\n🧩 Hệ sinh thái: Roothide (iphoneos-arm64e)\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)\n🗓️ Phát hành: 25/12/2026",
+      "Author": "Kyic",
+      "Section": "Tweaks",
+      "Architecture": "iphoneos-arm64e",
+      "Depends": "mobilesubstrate",
+      "Maintainer": "Kyic",
+      "Depiction": "https://2kgt.github.io/",
+      "SileoDepiction": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/debs.json",
+      "Installed-Size": "2980"
     }
   }
 }

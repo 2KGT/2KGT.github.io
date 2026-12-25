@@ -36,7 +36,7 @@
     }
   ],
   "description": "Tinh chỉnh Autoac từ Kyic storage.",
-  "changelog": "### v2.1.191 (hiện tại)\nCập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)",
+  "changelog": "### v2.1.205\n**✨ Mới**\n- Add files via upload\n\n📌 Hỗ trợ: YouTube 21.51.1  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.191 (hiện tại)\nCập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)",
   "icon": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png",
   "banner": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.png",
   "video": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
@@ -54,5 +54,5 @@
   "sha256": "b695024a90b41505ba339a6ef4bc948367eb1df681c2d5e911317176ab92e853",
   "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.191/com.kyic.autoac_2.1.191_iphoneos.dylib",
   "versionDate": "2026-12-17T00:29:52Z",
-  "generated_at": "2026-12-17T22:21:54Z"
+  "generated_at": "2026-12-25T01:23:12Z"
 }

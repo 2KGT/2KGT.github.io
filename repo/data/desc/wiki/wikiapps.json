@@ -26,7 +26,7 @@
       },
       "minOS": "10.0",
       "buildVersion": "202604270002",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://2kgt.github.io/repo/apps/LCSign/LCSign_1.0.7.ipa": {
       "bid": "com.huami.LoadController",
@@ -78,7 +78,7 @@
       },
       "minOS": "11.0",
       "buildVersion": "1",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://2kgt.github.io/repo/apps/Pocket/Pocket_0.8.1_下载deb_0.8.1.ipa": {
       "bid": "com.simplycode.PostBox-Pocket",
@@ -145,7 +145,7 @@
       "permissions": {},
       "minOS": "15.0",
       "buildVersion": "1",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://github.com/2KGT/2KGT.github.io/releases/download/v1.4.9/Turrit_1.4.9.ipa": {
       "bid": "com.seastar.turrit",
@@ -513,7 +513,7 @@
       "permissions": {},
       "minOS": "13.4",
       "buildVersion": "1",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://github.com/2KGT/2KGT.github.io/releases/download/v21.22.3/YouTube_21.22.3_1780302032.ipa": {
       "bid": "com.google.ios.youtube",
@@ -834,7 +834,7 @@
       },
       "minOS": "14.0",
       "buildVersion": "30",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://github.com/2KGT/2KGT.github.io/releases/download/V1.8/MuteOTA_1.8.ipa": {
       "bid": "com.MuteOTA.hbs",
@@ -857,7 +857,7 @@
       "permissions": {},
       "minOS": "16.0",
       "buildVersion": "1",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://github.com/2KGT/2KGT.github.io/releases/download/V1.1.8/UnKeySign_1.1.8.ipa": {
       "bid": "com.unkeysign.app",
@@ -885,7 +885,7 @@
       },
       "minOS": "14.0",
       "buildVersion": "1",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://github.com/2KGT/2KGT.github.io/releases/download/V1.1.28/Zebra_1.1.28.ipa": {
       "bid": "xyz.willy.Zebra",
@@ -910,7 +910,7 @@
       },
       "minOS": "10.0",
       "buildVersion": "1",
-      "shots_try": "2026-12-13"
+      "shots_try": "2026-12-25"
     },
     "https://github.com/2KGT/2KGT.github.io/releases/download/V.12.6.3/Telegram_12.6.3.ipa": {
       "bid": "ph.telegra.Telegraph",

@@ -28,7 +28,7 @@
     },
     {
       "label": "Phát hành",
-      "value": "17/12/2026"
+      "value": "25/12/2026"
     },
     {
       "label": "Định danh",
@@ -55,6 +55,6 @@
   "sha1": "7f502740e81b28e9c9ba6ae7727a5273c68f282c",
   "sha256": "d6deb84a6694ab03819b0f1392886bd962c2f6a72ed0dc36e497dd1a8a3e35f5",
   "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadFixerLol.dylib",
-  "versionDate": "2026-12-17T22:21:08Z",
-  "generated_at": "2026-12-17T22:21:54Z"
+  "versionDate": "2026-12-25T01:22:20Z",
+  "generated_at": "2026-12-25T01:23:12Z"
 }
