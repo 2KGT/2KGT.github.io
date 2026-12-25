@@ -1,4 +1,4 @@
-# version: 1.0.0 | 2026-12-18 | Chuẩn hoá nội dung hiển thị dùng chung cho dylib / deb / ipa: tinh gọn mô tả + "Có gì mới", thống nhất nhà phát triển, phiên bản, loại tệp
+# version: 1.1.1 | 2026-12-25 | sửa: dấu ngăn '━━ Cập nhật tự động ━━' (deb_desc.py) không được nhận → mô tả sản phẩm rỗng/lẫn khối cập nhật; nhận mục 'Chú ý'/'Ghi chú'; nhận dòng 'Yêu cầu: iOS …' | trước đó 1.1.0 | 2026-12-25 | mô tả đưa lên repo gọn theo mục (Mới/Sửa lỗi · Hỗ trợ · Hệ sinh thái · Tích hợp · Phát hành); bỏ dòng hook (chỉ dành cho bot); lọc câu commit mặc định kiểu 'Add files via upload'; nhận thêm dòng 'iOS: …' | trước đó 1.0.0 | 2026-12-18 | Chuẩn hoá nội dung hiển thị dùng chung cho dylib / deb / ipa: tinh gọn mô tả + "Có gì mới", thống nhất nhà phát triển, phiên bản, loại tệp
 # .github/scripts/core/describe.py
 """
 Một nơi duy nhất quyết định cách HIỂN THỊ nội dung cho cả 3 loại gói (dylib, deb, ipa):
@@ -23,6 +23,7 @@ _META = {
     "integ": re.compile(r"^tích hợp\s*:\s*(.+)$", re.I),
     "date":  re.compile(r"^phát hành\s*:\s*(.+)$", re.I),
     "arch":  re.compile(r"^kiến trúc\s*:\s*(.+)$", re.I),
+    "ios":   re.compile(r"^(?:yêu cầu(?: ios)?|ios tối thiểu|ios)\s*:\s*(.+)$", re.I),
     "hook":  re.compile(r"^(không phát hiện hook|hook\b|phát hiện hook).*$", re.I),
 }
 _SECTIONS = {
@@ -31,13 +32,19 @@ _SECTIONS = {
     "fix": ("🐛", "Sửa lỗi"), "fixes": ("🐛", "Sửa lỗi"), "fixed": ("🐛", "Sửa lỗi"),
     "thay đổi": ("🔧", "Thay đổi"), "changes": ("🔧", "Thay đổi"), "changelog": ("🔧", "Thay đổi"),
     "what's new": ("🔧", "Thay đổi"), "lưu ý": ("⚠️", "Lưu ý"),
+    "chú ý": ("⚠️", "Chú ý"), "ghi chú": ("📝", "Ghi chú"),
 }
-_SEP = re.compile(r"^\W*[—–\-=_~]{2,}\s*(.*?)\s*[—–\-=_~]{2,}\W*$")
+_SEP = re.compile(r"^\W*[—–\-=_~━─═▬]{2,}\s*(.*?)\s*[—–\-=_~━─═▬]{2,}\W*$")
 _SEP_WORDS = re.compile(r"cập nhật tự động|có gì mới|ghi chú phát hành|release note|changelog", re.I)
 _BULLET = re.compile(r"^[-•·*▪▸►‣]\s+(.*\S)\s*$")
 _NOISE = re.compile(
     r"^(cập nhật|update[d]?|nâng cấp|release)( lên| to)?( phiên bản| version| bản| ver)?\s*v?\d[\w.\-]*\.?$", re.I)
 _DATE = re.compile(r"\d{1,2}/\d{1,2}/\d{4}")
+# Câu commit mặc định của GitHub / Working Copy — không phải nội dung thay đổi, không đưa lên repo
+_COMMIT_NOISE = re.compile(
+    r"^(add|added|create|created|upload|uploaded|delete|deleted|update|updated|rename|renamed|move|moved)\b"
+    r"(\s+(files?|folders?|new files?|\S+\.\w{1,6}))?(\s+(via|using|with)\s+(upload|github|web|working copy))?\.?$"
+    r"|^(initial commit|auto[- ]?(sync|commit|build)\b.*|merge (branch|pull request)\b.*)$", re.I)
 
 
 def _lines(text):
@@ -94,7 +101,7 @@ def parse_note(text, name="", ver=""):
 
     def add(key, item):
         item = item.strip().rstrip(";")
-        if not item or _NOISE.match(item):
+        if not item or _NOISE.match(item) or _COMMIT_NOISE.match(item):
             return
         if key not in sections:
             sections[key] = []
@@ -157,13 +164,13 @@ def _hook_line(hook):
     return "⚠️ " + hook
 
 
-def tidy_note(text, name="", ver="", fmt="text", with_meta=True):
+def tidy_note(text, name="", ver="", fmt="text", with_meta=True, with_hook=False):
     """
     Viết lại ghi chú phát hành cho gọn, thống nhất:
       • bỏ dòng tiêu đề '<Tên> v1.2.3 — ngày', dòng ngăn, dòng 'Cập nhật phiên bản vX' (không mang thông tin)
       • các mục thay đổi giữ nguyên nội dung thật, gom theo nhóm (🔧 Cải tiến / 🐛 Sửa lỗi / ✨ Mới)
-      • thông tin kèm theo rút gọn còn 1 dòng mỗi loại (Hỗ trợ · Bản dựng · Tích hợp · Hook)
-      • ngày phát hành, kiến trúc không lặp ở đây (đã có trong 'Thông tin chi tiết')
+      • thông tin kèm theo 1 dòng mỗi loại: Hỗ trợ (iOS · YouTube) · Hệ sinh thái · Tích hợp · Phát hành
+      • dòng Hook (khớp/hỏng) mặc định KHÔNG hiển thị (with_hook=False) — dành cho thông báo bot
     fmt: 'text' (JSON Feather/AltStore — hiển thị chữ thuần) | 'md' (Sileo — markdown)
     """
     p = parse_note(text, name, ver)
@@ -183,17 +190,27 @@ def tidy_note(text, name="", ver="", fmt="text", with_meta=True):
     if with_meta:
         m = p["meta"]
         info = []
+        sup = []
+        if m.get("ios"):
+            sup.append(m["ios"] if re.search(r"ios", m["ios"], re.I) else f"iOS {m['ios']}")
         if m.get("best"):
-            info.append(f"📌 Hỗ trợ: {m['best']}")
+            sup.append(m["best"] + " (tốt nhất)")
+        if sup:
+            info.append("📌 Hỗ trợ: " + " · ".join(sup))
         if m.get("eco"):
-            info.append(f"🧩 Bản dựng: {_short_eco(m['eco'])}")
+            info.append(f"🧩 Hệ sinh thái: {_short_eco(m['eco'])}")
         if m.get("integ"):
             info.append(f"🔗 Tích hợp: {m['integ']}")
-        if m.get("hook"):
+        d = m.get("date", "")
+        d = fmt_date(d) or d
+        if d:
+            info.append(f"🗓️ Phát hành: {d}")
+        # Dòng hook (13/22 khớp…) KHÔNG đưa lên repo — chỉ thông báo bot đọc (notify.py)
+        if with_hook and m.get("hook"):
             info.append(_hook_line(m["hook"]))
         if info:
             out.append("")
-            out.extend(info if fmt == "text" else [i + "  " for i in info])
+            out.extend(info if fmt == "text" else [x + "  " for x in info])
 
     res = "\n".join(out).strip()
     return res
