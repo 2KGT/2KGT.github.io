@@ -29,6 +29,17 @@
           "sha256": "429aa016953273d3b4d70162d9df715b91ea238f20e93eb25c111a89cb90b788"
         },
         {
+          "version": "2.1.204",
+          "date": "2026-12-25T01:50:58Z",
+          "size": 2890080,
+          "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.204/com.kyic.autoac_2.1.204_iphoneos.dylib",
+          "localizedDescription": "✨ Mới\n• Add files via upload\n\n📌 Hỗ trợ: YouTube 21.51.1\n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless\n🔗 Tích hợp: YouTube X, NoYTPremium\n✅ Hook ổn định (13/22 đã khớp)",
+          "architecture": "iphoneos",
+          "md5": "5bd6deb8d612400eefd568a8224e82fb",
+          "sha1": "8cdb4b7076ecb1a0f8af4466bca645f91ba580bd",
+          "sha256": "764dc596028a2d892f9d3c4428cabd91ff7b9060e66e48f8775cac7ebe07aea5"
+        },
+        {
           "version": "2.1.191",
           "date": "2026-12-17T00:29:52Z",
           "size": 2291728,
@@ -61,13 +72,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-25T01:22:20Z",
+      "versionDate": "2026-12-25T01:51:39Z",
       "size": 235136,
       "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/FixIpa.dylib",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-25T01:22:20Z",
+          "date": "2026-12-25T01:51:39Z",
           "size": 235136,
           "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/FixIpa.dylib",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -100,13 +111,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-25T01:22:20Z",
+      "versionDate": "2026-12-25T01:51:39Z",
       "size": 6480704,
       "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/LoadControl.dylib",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-25T01:22:20Z",
+          "date": "2026-12-25T01:51:39Z",
           "size": 6480704,
           "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/LoadControl.dylib",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -139,13 +150,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-25T01:22:20Z",
+      "versionDate": "2026-12-25T01:51:39Z",
       "size": 235856,
       "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass1.dylib",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-25T01:22:20Z",
+          "date": "2026-12-25T01:51:39Z",
           "size": 235856,
           "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass1.dylib",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -178,13 +189,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-25T01:22:20Z",
+      "versionDate": "2026-12-25T01:51:39Z",
       "size": 102560,
       "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass2.dylib",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-25T01:22:20Z",
+          "date": "2026-12-25T01:51:39Z",
           "size": 102560,
           "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/Sideloadbypass2.dylib",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -217,13 +228,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-25T01:22:20Z",
+      "versionDate": "2026-12-25T01:51:39Z",
       "size": 90467,
       "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadFixerLol.dylib",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-25T01:22:20Z",
+          "date": "2026-12-25T01:51:39Z",
           "size": 90467,
           "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadFixerLol.dylib",
           "localizedDescription": "Cập nhật lên v1.0.",
@@ -256,13 +267,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic.png",
       "tintColor": "848ef9",
       "version": "1.0",
-      "versionDate": "2026-12-25T01:22:20Z",
+      "versionDate": "2026-12-25T01:51:39Z",
       "size": 70176,
       "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadKeychainFix.dylib",
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-25T01:22:20Z",
+          "date": "2026-12-25T01:51:39Z",
           "size": 70176,
           "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadKeychainFix.dylib",
           "localizedDescription": "Cập nhật lên v1.0.",

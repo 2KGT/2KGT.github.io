@@ -6,6 +6,18 @@
 
 | Tiêu đề | Nội dung |
 |---|---|
+| ⏱️ Time | 25/12/2026 08:52 |
+| 👤 Author | GitHub Action |
+| 💬 Commit | 🚀 Auto Sync: 17 apps, 112 tweaks | 25/12/2026 01:23 [skip ci] |
+| 📊 Overview | 39 file · 0 thư mục thay đổi |
+| 🛠️ Các thay đổi | ✨ Thêm (9)<br>`repo/data/desc/dylibs/Autoac/com.kyic.autoac_2.1.204_iphoneos.json`<br>`repo/data/desc/dylibs/Autoac/v2.1.204.txt`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.204_iphoneos-arm.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.204_iphoneos-arm.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.204_iphoneos-arm64.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.204_iphoneos-arm64.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.204_iphoneos-arm64e.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.204_iphoneos-arm64e.json`<br>`repo/data/desc/tweaks/AutoAC/v2.1.204.txt`<br><details><summary>✏️ Sửa (30)</summary><br>`repo/Packages`<br>`repo/Packages.bz2`<br>`repo/Packages.gz`<br>`repo/Packages.xz`<br>`repo/Release`<br>`repo/apps.json`<br>`repo/data/desc/dylibs/Autoac/com.kyic.autoac_2.1.191_iphoneos.json`<br>`repo/data/desc/dylibs/Autoac/com.kyic.autoac_2.1.205_iphoneos.json`<br>`repo/data/desc/dylibs/FixIpa/FixIpa.json`<br>`repo/data/desc/dylibs/LoadControl/LoadControl.json`<br>`repo/data/desc/dylibs/SideloadFixerLol/sideloadFixerLol.json`<br>`repo/data/desc/dylibs/SideloadKeychainFix/sideloadKeychainFix.json`<br>`repo/data/desc/dylibs/Sideloadbypass1/Sideloadbypass1.json`<br>`repo/data/desc/dylibs/Sideloadbypass2/Sideloadbypass2.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.191_iphoneos-arm.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.191_iphoneos-arm.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.191_iphoneos-arm64.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.191_iphoneos-arm64.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.191_iphoneos-arm64e.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.191_iphoneos-arm64e.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.205_iphoneos-arm.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.205_iphoneos-arm.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.205_iphoneos-arm64.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.205_iphoneos-arm64.json`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.205_iphoneos-arm64e.html`<br>`repo/data/desc/tweaks/AutoAC/com.kyic.autoac_2.1.205_iphoneos-arm64e.json`<br>`repo/data/desc/wiki/wikidebs.json`<br>`repo/data/desc/wiki/wikidylibs.json`<br>`repo/debs.json`<br>`repo/dylibs.json`</details> |
+| ❓ Nguyên nhân | Hệ thống tự động kích hoạt khi có release mới (published/created/edited) · Cập nhật mô tả ứng dụng (depiction) · Commit: 🚀 Auto Sync: 17 apps, 112 tweaks | 25/12/2026 01:23 [skip ci] |
+| 🎯 Kết quả | ✅ Hoàn tất<br><br>📄 File (39): ✏️ Sửa 30, ✨ Thêm 9 |
+
+---
+
+| Tiêu đề | Nội dung |
+|---|---|
 | ⏱️ Time | 25/12/2026 08:23 |
 | 👤 Author | GitHub Action |
 | 💬 Commit | 🚀 Initial Clean Repository Base [skip ci] |

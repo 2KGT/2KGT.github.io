@@ -36,7 +36,7 @@
     }
   ],
   "description": "Tinh chỉnh Autoac từ Kyic storage.",
-  "changelog": "### v2.1.205 (hiện tại)\n**✨ Mới**\n- Add files via upload\n\n📌 Hỗ trợ: YouTube 21.51.1  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.191\nCập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)",
+  "changelog": "### v2.1.205 (hiện tại)\n**✨ Mới**\n- Add files via upload\n\n📌 Hỗ trợ: YouTube 21.51.1  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.204\n**✨ Mới**\n- Add files via upload\n\n📌 Hỗ trợ: YouTube 21.51.1  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)\n\n### v2.1.191\nCập nhật lên v2.1.191.\n\n📌 Hỗ trợ: YouTube 21.49.5  \n🧩 Bản dựng: Dylib · Rootful · Roothide · Rootless  \n🔗 Tích hợp: YouTube X, NoYTPremium  \n✅ Hook ổn định (13/22 đã khớp)",
   "icon": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/AutoAC.png",
   "banner": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_banner.png",
   "video": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
@@ -54,5 +54,5 @@
   "sha256": "429aa016953273d3b4d70162d9df715b91ea238f20e93eb25c111a89cb90b788",
   "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/autoac-v2.1.205/com.kyic.autoac_2.1.205_iphoneos.dylib",
   "versionDate": "2026-12-25T01:21:42Z",
-  "generated_at": "2026-12-25T01:23:11Z"
+  "generated_at": "2026-12-25T01:52:33Z"
 }

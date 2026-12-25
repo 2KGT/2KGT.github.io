@@ -6,14 +6,14 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Kho tài nguyên ứng dụng của Kyic Premium Store.
-Date: Fri, 25 Dec 2026 01:23:11 UTC
+Date: Fri, 25 Dec 2026 01:52:32 UTC
 MD5Sum:
- 6a706ad96b131a87cc903739dc58f253    94549 Packages
- 30dc9d6b856de74ecdad9156af06202a    16247 Packages.gz
- 82c5184b96045fa1e3da889e8e945ea9    14573 Packages.bz2
- e48236720ab570ad5c99bea908f8780c    14328 Packages.xz
+ c096d18b9ea895ad4cd035c74a6b9ab3    97072 Packages
+ 699c40ff6f814c479b8bd5d745fa8340    16454 Packages.gz
+ 159fa4f007f6da35611676a683430de7    14842 Packages.bz2
+ ad7f1fb54118f06e00f8a1b1a2197218    14500 Packages.xz
 SHA256:
- b97000c4f31221393a51be949fc35768135fd56767809bbcbc5e88ded4b6ff4c    94549 Packages
- 9cd5471b79f45b928c9162831a680061b871d01b2e0ae40a2ee5347df7a762ef    16247 Packages.gz
- 74f00eb717243cd719e525c153bc073e0f0132bf0ec46d5d6a1c40eaaa33c97a    14573 Packages.bz2
- 647201ed099da3ffb0c05f806b32a57b54b4d9e5a0c681a0ec66a5ee55437349    14328 Packages.xz
+ 468e6d84188c00201acf9461e912348887eca47f2411a001c1190876a7125cd9    97072 Packages
+ a39656c3c92a64729a357d367f26fd0e174eb24b5443564f7cb31c43406371b2    16454 Packages.gz
+ da5e8054f5401966d63be09178c25dd202994d4e0e990f2242d7e38ed55db97d    14842 Packages.bz2
+ 5d21963eabb8c0cd8a646ef9fe57cce092e4d4211c7bb1103511e382eadaccc6    14500 Packages.xz
