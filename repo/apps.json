@@ -89,13 +89,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/ESign.png",
       "tintColor": "848ef9",
       "version": "5.0.2",
-      "versionDate": "2026-12-25T07:34:22Z",
+      "versionDate": "2026-12-26T08:05:02Z",
       "size": 7473847,
       "downloadURL": "https://2kgt.github.io/repo/apps/ESign/ESign_5.0.2.ipa",
       "versions": [
         {
           "version": "5.0.2",
-          "date": "2026-12-25T07:34:22Z",
+          "date": "2026-12-26T08:05:02Z",
           "size": 7473847,
           "downloadURL": "https://2kgt.github.io/repo/apps/ESign/ESign_5.0.2.ipa",
           "localizedDescription": "Cập nhật phiên bản Premium v5.0.2 từ Kyic storage."
@@ -202,13 +202,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/Feather.png",
       "tintColor": "848ef9",
       "version": "2.8.2",
-      "versionDate": "2026-12-25T07:34:22Z",
+      "versionDate": "2026-12-26T08:05:02Z",
       "size": 14210105,
       "downloadURL": "https://2kgt.github.io/repo/apps/Feather/Feather_2.8.2.ipa",
       "versions": [
         {
           "version": "2.8.2",
-          "date": "2026-12-25T07:34:22Z",
+          "date": "2026-12-26T08:05:02Z",
           "size": 14210105,
           "downloadURL": "https://2kgt.github.io/repo/apps/Feather/Feather_2.8.2.ipa",
           "localizedDescription": "Cập nhật phiên bản Premium v2.8.2 từ Kyic storage."
@@ -763,13 +763,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/%E5%85%A8%E8%83%BD%E7%AD%BE.png",
       "tintColor": "848ef9",
       "version": "26.0.5",
-      "versionDate": "2026-12-25T07:34:22Z",
+      "versionDate": "2026-12-26T08:05:02Z",
       "size": 5579478,
       "downloadURL": "https://2kgt.github.io/repo/apps/AllSign/%E5%85%A8%E8%83%BD%E7%AD%BE_26.0.5.ipa",
       "versions": [
         {
           "version": "26.0.5",
-          "date": "2026-12-25T07:34:22Z",
+          "date": "2026-12-26T08:05:02Z",
           "size": 5579478,
           "downloadURL": "https://2kgt.github.io/repo/apps/AllSign/%E5%85%A8%E8%83%BD%E7%AD%BE_26.0.5.ipa",
           "localizedDescription": "Cập nhật phiên bản Premium v26.0.5 từ Kyic storage."
@@ -799,7 +799,7 @@
       "title": "App mới: BiliBili",
       "identifier": "new-com.bstar.intl",
       "caption": "Phiên bản 2.70.0 đã sẵn sàng.",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "imageURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/BiliBili.png",
       "url": "https://github.com/2KGT/2KGT.github.io/blob/main/README.md",
       "appIdentifier": "com.bstar.intl"
@@ -808,7 +808,7 @@
       "title": "Donate",
       "identifier": "feather-donate",
       "caption": "Ủng hộ Kyic storage!",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "imageURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/donate.png",
       "url": "https://www.paypal.me/225668",
       "appIdentifier": "com.bstar.intl"
@@ -817,7 +817,7 @@
       "title": "About",
       "identifier": "feather-about",
       "caption": "Chào mừng!",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "imageURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/about.png",
       "url": "https://github.com/2KGT/2KGT.github.io/blob/main/README.md",
       "appIdentifier": "com.bstar.intl"

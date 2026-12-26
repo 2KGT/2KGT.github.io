@@ -28,7 +28,7 @@
     },
     {
       "label": "Phát hành",
-      "value": "25/12/2026"
+      "value": "26/12/2026"
     },
     {
       "label": "Định danh",
@@ -55,6 +55,6 @@
   "sha1": "5df085b6d5a90dd8fe0e0b392a248e8c96443ca8",
   "sha256": "f8d81929c4de5799c9f5cb5b3e7d7410a7374224bef63afe88128f66fc351d79",
   "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/sideloadKeychainFix.dylib",
-  "versionDate": "2026-12-25T07:34:22Z",
-  "generated_at": "2026-12-25T07:35:17Z"
+  "versionDate": "2026-12-26T08:05:02Z",
+  "generated_at": "2026-12-26T08:05:47Z"
 }
