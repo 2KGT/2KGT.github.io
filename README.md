@@ -8,7 +8,8 @@
   </a>
 </p>
 
-<a href="https://github.com/2KGT/build/actions/workflows/tweaks.yaml">
+</p>
+<a href="https://github.com/2KGT/repo/actions/workflows/*.yaml">
   <img src="https://img.shields.io/badge/Run_Workflow-2ea44f?logo=githubactions&logoColor=white&style=flat-square" alt="Run Workflow">
 </a>
   &nbsp;&nbsp;
