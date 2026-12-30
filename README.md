@@ -8,10 +8,9 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/2KGT/repo/actions">
-    <img src="https://img.shields.io/github/actions/workflow/status/2KGT/repo/*.yaml?label=build%20Status&style=flat-square" alt="Run Workflows">
-  </a>
+<a href="https://github.com/2KGT/build/actions/workflows/tweaks.yaml">
+  <img src="https://img.shields.io/badge/Run_Workflow-2ea44f?logo=githubactions&logoColor=white&style=flat-square" alt="Run Workflow">
+</a>
   &nbsp;&nbsp;
   <a href="https://github.com/2KGT/repo/tree/main/.github/workflows">
     <img src="https://img.shields.io/badge/Edit_Workflows-blue?logo=github&style=flat-square" alt="Edit Workflows">
