@@ -7,8 +7,6 @@
     <img src="https://img.shields.io/badge/ADD_TO_SOURCE-848ef9?style=for-the-badge&logo=apple&logoColor=white" alt="Add to Source">
   </a>
 </p>
-
-</p>
 <a href="https://github.com/2KGT/2KGT.github.io/tree/main/.github/workflows/">
   <img src="https://img.shields.io/badge/Run_Workflow-2ea44f?logo=githubactions&logoColor=white&style=flat-square" alt="Run Workflow">
 </a>
