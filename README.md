@@ -10,13 +10,14 @@
 
 <p align="center">
   <a href="https://github.com/2KGT/repo/actions">
-    <img src="https://img.shields.io/github/actions/workflow/status/2KGT/repo/main.yml?label=Build%20Status&style=flat-square" alt="Build Status">
+    <img src="https://img.shields.io/github/actions/workflow/status/2KGT/repo/main.yaml?label=repo%20Status&style=flat-square" alt="repo Status">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/2KGT/repo/tree/main/.github/workflows">
     <img src="https://img.shields.io/badge/Edit_Workflows-blue?logo=github&style=flat-square" alt="Edit Workflows">
   </a>
 </p>
+
 <p align="center">
   Đây là lưu trữ tĩnh (Static Distribution Zone) Kho lưu trữ tổng hợp đồng bộ tự động.
 </p>
