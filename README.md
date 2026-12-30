@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/2KGT/repo/actions">
-    <img src="https://img.shields.io/github/actions/workflow/status/2KGT/repo/main.yaml?label=build%20Status&style=flat-square" alt="repo Status">
+    <img src="https://img.shields.io/github/actions/workflow/status/2KGT/repo/*.yaml?label=build%20Status&style=flat-square" alt="Run Workflows">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/2KGT/repo/tree/main/.github/workflows">
