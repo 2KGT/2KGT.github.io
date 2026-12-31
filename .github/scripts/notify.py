@@ -16,6 +16,7 @@ AI: xem gemini.py (GEMINI_API_KEY…9, GEMINI_KEY_LANE=even cho repo kho, GEMINI
 """
 
 import os
+import re
 import json
 import time
 import datetime
@@ -274,7 +275,7 @@ def notify_release(tag, release_name, body, assets, release_url="", repo_name=""
     if len(notes) > 300:
         notes = notes[:297] + "..."
     lines = [title("🚀", "PHÁT HÀNH"), DIV,
-             f"⏲️ <b>Phiên bản:</b> <code>{esc(tag or 'unknown')}</code>",
+             f"⏲️ <b>Phiên bản:</b> <code>{esc((re.search(r'v?\d+(?:\.\d+)+', release_name or '') or [tag or 'unknown'])[0])}</code>",
              f"📝 <b>Tên:</b> {esc(release_name or tag or 'New Release')}"]
     if repo_name:
         lines.append(f"📦 <b>Repo:</b> <code>{esc(repo_name)}</code>")
