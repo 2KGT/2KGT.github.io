@@ -1,0 +1,6 @@
+Tweaks v21.51.1
+
+Đóng gói tự động (Package #1)
+- IPA gốc: v21.51.1
+- Tweak: com.kyic.autoac_2.1.227_iphoneos-arm64.deb
+- Đầu ra: Tweaks_21.51.1_run1.ipa

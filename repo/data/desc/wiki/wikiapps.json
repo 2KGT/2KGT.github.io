@@ -1196,6 +1196,34 @@
       "minOS": "15.0",
       "buildVersion": "12",
       "shots_try": "2026-12-13"
+    },
+    "https://github.com/2KGT/2KGT.github.io/releases/download/app-tweaks-v/Tweaks_21.51.1_run1.ipa": {
+      "bid": "com.google.ios.youtube",
+      "ver": "21.51.1",
+      "name": "Tweaks",
+      "size": 146171852,
+      "icon": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/Tweaks.jpg",
+      "banner": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_banner.jpg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_1.jpg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_2.jpg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_3.jpg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_4.jpg",
+        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_5.jpg"
+      ],
+      "desc": "Tải ứng dụng YouTube chính thức dành cho iPhone và iPad. Khám phá nội dung mọi người đang xem – từ những video nhạc nổi bật nhất đến nội dung trò chơi, thời trang, làm đẹp, tin tức, giáo dục, cùng nhiều nội dung khác. Đăng ký kênh bạn yêu thích, tạo nội dung của riêng bạn, chia sẻ với bạn bè và xem trên mọi thiết bị.\n\nXem và đăng ký\n● Duyệt xem nội dung đề xuất dành riêng cho bạn trên Trang chủ\n● Nắm bắt thông tin mới nhất từ những kênh bạn yêu thích trong thẻ Kênh đăng ký\n● Tìm các video bạn đã xem, đã thích và lưu để xem sau trong Thư viện\n\nKhám phá các chủ đề khác nhau, nội dung thịnh hành và đang nổi lên (chỉ có tại một số quốc gia)\n● Nắm bắt tin tức các nội dung thịnh hành về âm nhạc, trò chơi, làm đẹp, tin tức, giáo dục và nhiều nội dung khác\n● Khám phá nội dung thịnh hành trên YouTube và khắp thế giới tại trang Khám phá\n● Tìm hiểu về những người sáng tạo, người chơi trò chơi và nghệ sĩ nổi bật đang lên (chỉ có tại một số quốc gia)\n\nKết nối với cộng đồng trên YouTube\n● Theo dõi người sáng tạo yêu thích của bạn thông qua Bài đăng, Câu chuyện, Buổi công chiếu và Sự kiện trực tiếp\n● Tham gia trò chuyện thông qua bình luận và tương tác với người sáng tạo cũng như các thành viên khác trong cộng đồng\n\nTạo nội dung từ thiết bị di động của bạn\n● Đăng hoặc tải video của riêng bạn lên ngay trong ứng dụng\n● Tương tác với khán giả theo thời gian thực thông qua việc phát trực tiếp ngay trong ứng dụng\n\nTìm ra trải nghiệm phù hợp với bạn và gia đình bạn (chỉ có tại một số quốc gia)\n● Mỗi gia đình đều có cách riêng khi xem video trực tuyến. Tìm hiểu về các lựa chọn dành cho bạn: Ứng dụng YouTube Kids hoặc trải nghiệm mới có sự giám sát của cha mẹ trên YouTube tại youtube.com/myfamily\n\nỦng hộ người sáng tạo bạn yêu thích thông qua chương trình hội viên của kênh (chỉ có tại một số quốc gia)\n● Tham gia gói hội viên có tính phí hằng tháng để ủng hộ nỗ lực sáng tạo của các kênh\n● Nhận đặc quyền mà kênh cung cấp và trở thành một phần trong cộng đồng của kênh\n● Xuất hiện nổi bật trong phần bình luận và trò chuyện trực tiếp với huy hiệu hội viên trung thành bên cạnh tên người dùng của bạn\n\nNâng cấp lên gói YouTube Premium (chỉ có tại một số quốc gia)\n● Xem video không có quảng cáo trong khi vẫn dùng các ứng dụng khác hoặc khi màn hình khóa\n● Giúp bạn lưu video để xem khi cần – như khi trên máy bay hoặc trên đường đi làm\n● Nhận lợi ích sử dụng YouTube Music Premium\n\nLưu ý: Nếu bạn đăng ký qua Apple, khoản thanh toán sẽ được tính vào tài khoản App Store khi bạn xác nhận giao dịch mua. Gói đăng ký sẽ tự động gia hạn, trừ phi bạn tắt tính năng tự động gia hạn ít nhất 24 giờ trước khi kỳ đăng ký hiện tại kết thúc. Trong vòng 24 giờ trước khi kỳ đăng ký hiện tại kết thúc, tài khoản sẽ được tính phí gia hạn bằng với mức phí của gói đã chọn. Bạn có thể quản lý các gói đăng ký và tính năng tự động gia hạn bằng cách chuyển đến phần Cài đặt tài khoản sau khi mua.\n\nĐiều khoản của YouTube về dịch vụ có tính phí: https://www.youtube.com/t/terms_paidservice.\nChính sách quyền riêng tư: https://www.google.com/policies/privacy",
+      "permissions": {
+        "Máy ảnh": "This lets you create videos using the app.",
+        "Micro": "This lets you include audio with your videos and search using your voice.",
+        "Thư viện ảnh": "This lets you upload media you've already created.",
+        "Vị trí khi dùng ứng dụng": "This enables local content discovery, improved recommendations, and enhanced search results.",
+        "Danh bạ": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+        "Thiết bị ngoại vi Bluetooth": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+        "Theo dõi quảng cáo": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+        "Mạng cục bộ": "Access to your network allows YouTube to discover and connect to devices such as your TV."
+      },
+      "minOS": "17.0",
+      "buildVersion": "21.51.1"
     }
   }
 }
