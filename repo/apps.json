@@ -89,13 +89,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/ESign.png",
       "tintColor": "848ef9",
       "version": "5.0.2",
-      "versionDate": "2027-01-01T05:43:04Z",
+      "versionDate": "2027-01-01T11:40:07Z",
       "size": 7473847,
       "downloadURL": "https://2kgt.github.io/repo/apps/ESign/ESign_5.0.2.ipa",
       "versions": [
         {
           "version": "5.0.2",
-          "date": "2027-01-01T05:43:04Z",
+          "date": "2027-01-01T11:40:07Z",
           "size": 7473847,
           "downloadURL": "https://2kgt.github.io/repo/apps/ESign/ESign_5.0.2.ipa",
           "localizedDescription": "Cập nhật phiên bản Premium v5.0.2 từ Kyic storage."
@@ -202,13 +202,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/Feather.png",
       "tintColor": "848ef9",
       "version": "2.8.2",
-      "versionDate": "2027-01-01T05:43:04Z",
+      "versionDate": "2027-01-01T11:40:07Z",
       "size": 14210105,
       "downloadURL": "https://2kgt.github.io/repo/apps/Feather/Feather_2.8.2.ipa",
       "versions": [
         {
           "version": "2.8.2",
-          "date": "2027-01-01T05:43:04Z",
+          "date": "2027-01-01T11:40:07Z",
           "size": 14210105,
           "downloadURL": "https://2kgt.github.io/repo/apps/Feather/Feather_2.8.2.ipa",
           "localizedDescription": "Cập nhật phiên bản Premium v2.8.2 từ Kyic storage."
@@ -649,47 +649,6 @@
     },
     {
       "name": "YouTube",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "Kyic storage",
-      "subtitle": "IPA",
-      "fileType": "IPA",
-      "localizedDescription": "Kết nối bạn với thế giới âm nhạc: ● Các màn trình diễn trực tiếp, bản hát lại, bản phối lại và nội dung âm nhạc mà bạn sẽ không tìm thấy ở nơi nào khác ● Hàng nghìn danh sách phát được tuyển chọn cho nhiều thể loại và hoạt động Tận hưởng âm nhạc dành riêng cho bạn trong mọi khoảnh khắc: ● Danh sách phát cá nhân và danh sách nhạc kết hợp ● Danh sách nhạc kết hợp theo hoạt động dành riêng cho bạn ● Tạo danh sách phát dựa trên các bài hát đề xuất hoặc cùng những người hâm mộ âm nhạc khác xây dựng danh sách phát hoàn hảo ● Thư viện nhạc được sắp xếp gọn gàng, lưu lại tất cả những nghệ sĩ bạn đăng ký theo dõi, danh sách phát đã tạo cũng như những bài hát bạn đã thích và thêm vào Luôn bắt kịp xu hướng và khám phá nhạc mới: ● Xem các bản phát hành mới ● Khám phá âm nhạc theo thể loại (Hip Hop, Pop, Đồng quê, Dance và Electronic, Blues, Indie và Alternative, Jazz, Kpop, Latinh, Rock cùng nhiều thể loại khác) ● Khám phá âm nhạc theo tâm trạng (nhạc thư thái, yêu đời, nhạc nạp năng lượng, nhạc cho giấc ngủ, nhạc giúp tập trung, nhạc trữ tình, nhạc cho giờ tập thể dục, nhạc nghe khi di chuyển và nhạc tiệc tùng) ● Khám phá các bảng xếp hạng hàng đầu trên khắp thế giới Nâng tầm trải nghiệm nghe nhờ các tính năng độc đáo: ● Hiện lời bài hát để bạn hát theo những bài hát yêu thích ● Tải nhạc từ thiết bị lên để tận hưởng âm nhạc ở một nơi tập trung là YouTube Music ● Nghe nhạc trên điện thoại, máy tính, loa thông minh, TV thông minh, ô tô, đồng hồ thông minh và cả trong những ứng dụng mà bạn yêu thích. ● Hỗ trợ Google Maps, Waze, Google Assistant cùng nhiều ứng dụng khác. Nâng cấp lên Music Premium (chỉ có ở một số quốc gia) để: ● Nghe không quảng cáo ● Phát nhạc trong nền ● Chuyển đổi mượt mà giữa âm thanh và video (chỉ khi dùng YouTube Music) Thành viên YouTube Music Premium vẫn có thể thấy, nghe hoặc trải nghiệm yếu tố thương hiệu hoặc nội dung quảng bá do nhà sáng tạo lồng ghép. ------------ Nếu bạn đăng ký qua iTunes: Thanh toán sẽ được tính vào Tài khoản iTunes khi xác nhận mua. Đăng ký tự động gia hạn trừ khi tự động gia hạn bị tắt ít nhất 24 giờ trước khi kết thúc giai đoạn hiện tại. Tài khoản sẽ bị tính phí gia hạn trong vòng 24 giờ trước khi kết thúc giai đoạn hiện tại với giá của gói đã chọn. Bạn có thể quản lý đăng ký và tự động gia hạn bằng cách chuyển đến Cài đặt tài khoản sau khi mua. Bất kỳ phần nào chưa sử dụng trong giai đoạn dùng thử miễn phí sẽ bị mất khi mua đăng ký. Điều khoản dịch vụ trả phí của YouTube: https://www.youtube.com/t/terms_paidservice Chính sách bảo mật: https://www.google.com/policies/privacy",
-      "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/YouTube.png",
-      "tintColor": "848ef9",
-      "version": "9.51.1",
-      "versionDate": "2027-01-01T01:06:29Z",
-      "size": 109051934,
-      "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/v9.51.1/YouTube.Music_v9.51.1.ipa",
-      "versions": [
-        {
-          "version": "9.51.1",
-          "date": "2027-01-01T01:06:29Z",
-          "size": 109051934,
-          "downloadURL": "https://github.com/2KGT/2KGT.github.io/releases/download/v9.51.1/YouTube.Music_v9.51.1.ipa",
-          "localizedDescription": "🔧 Thay đổi\n• Ytmusic v0.1.4\n\n📌 Hỗ trợ: YouTube Music 9.51.1 (tốt nhất)\n🗓️ Phát hành: 01/01/2027"
-        }
-      ],
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_1.jpg",
-        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_2.jpg",
-        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_3.jpg",
-        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_4.jpg",
-        "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/images/YouTube/YouTube_5.jpg"
-      ],
-      "videoURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/default/Kyic_video.mp4",
-      "appPermissions": {
-        "Máy ảnh": "To take a profile picture, allow YouTube Music to access your camera.",
-        "Micro": "This lets you include audio with your videos.",
-        "Thư viện ảnh": "To choose a profile picture, allow YouTube Music to access your photos.",
-        "Ghi vào Thư viện ảnh": "To save images, allow YouTube Music to access your photo library.",
-        "Danh bạ": "This will allow you to invite your family into your membership plan.",
-        "Kết nối Bluetooth": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-        "Thiết bị ngoại vi Bluetooth": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-        "Mạng cục bộ": "Access to your network allows YouTube Music to discover and connect to devices such as your TV."
-      }
-    },
-    {
-      "name": "YouTube",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Kyic storage",
       "subtitle": "IPA",
@@ -804,13 +763,13 @@
       "iconURL": "https://raw.githubusercontent.com/2KGT/2KGT.github.io/main/repo/data/icons/%E5%85%A8%E8%83%BD%E7%AD%BE.png",
       "tintColor": "848ef9",
       "version": "26.0.5",
-      "versionDate": "2027-01-01T05:43:04Z",
+      "versionDate": "2027-01-01T11:40:07Z",
       "size": 5579478,
       "downloadURL": "https://2kgt.github.io/repo/apps/AllSign/%E5%85%A8%E8%83%BD%E7%AD%BE_26.0.5.ipa",
       "versions": [
         {
           "version": "26.0.5",
-          "date": "2027-01-01T05:43:04Z",
+          "date": "2027-01-01T11:40:07Z",
           "size": 5579478,
           "downloadURL": "https://2kgt.github.io/repo/apps/AllSign/%E5%85%A8%E8%83%BD%E7%AD%BE_26.0.5.ipa",
           "localizedDescription": "Cập nhật phiên bản Premium v26.0.5 từ Kyic storage."
