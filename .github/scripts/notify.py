@@ -274,8 +274,10 @@ def notify_release(tag, release_name, body, assets, release_url="", repo_name=""
     notes = (body or "").strip()
     if len(notes) > 300:
         notes = notes[:297] + "..."
+    _m = re.search(r"v?[0-9]+(?:[.][0-9]+)+", release_name or "")
+    shown_ver = _m.group(0) if _m else (tag or "unknown")
     lines = [title("🚀", "PHÁT HÀNH"), DIV,
-             f"⏲️ <b>Phiên bản:</b> <code>{esc((re.search(r'v?\d+(?:\.\d+)+', release_name or '') or [tag or 'unknown'])[0])}</code>",
+             f"⏲️ <b>Phiên bản:</b> <code>{esc(shown_ver)}</code>",
              f"📝 <b>Tên:</b> {esc(release_name or tag or 'New Release')}"]
     if repo_name:
         lines.append(f"📦 <b>Repo:</b> <code>{esc(repo_name)}</code>")
