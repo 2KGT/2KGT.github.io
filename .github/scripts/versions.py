@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# version: 1.3.0 | 2026-12-31 | --stamp tự dọn dòng version: chỉ giữ bản hiện tại + 1 bản gần nhất ('trước đó'), bảng VERSIONS.md chỉ hiện mô tả bản hiện tại | trước đó 1.2.0 | 2026-12-17 | VERSIONS.md chuyển từ .github/ sang docs/ (gom file tự sinh về một chỗ)
+# version: 1.4.0 | 2027-01-01 | tự gán thêm dòng '# <đường dẫn thật của file>' ngay dưới dòng version (thay version_stamp.py); thêm --paths điền một lần cho mọi file; theo dõi cả .github/ISSUE_TEMPLATE | trước đó 1.3.0 | 2026-12-31 | --stamp tự dọn dòng version: chỉ giữ bản hiện tại + 1 bản gần nhất
 # .github/scripts/versions.py
 """
 TỰ ĐỘNG HOÁ VERSIONS.md
@@ -9,6 +9,8 @@ TỰ ĐỘNG HOÁ VERSIONS.md
   python3 .github/scripts/versions.py --stamp A B     TỰ GÁN version + ngày cho file đã sửa (A..B):
                                                       chưa có dòng version → 1.0.0 · sửa mà số không đổi → patch+1 ·
                                                       bạn tự tăng số → giữ nguyên · luôn đặt ngày = hôm nay (giờ VN)
+                                                      + luôn đảm bảo dòng '# <đường dẫn thật>' nằm ngay dưới dòng version
+  python3 .github/scripts/versions.py --paths         điền/sửa dòng '# <đường dẫn thật>' cho MỌI file hệ thống (không đổi số version)
 
 Nguồn dữ liệu (không ghi tay gì vào VERSIONS.md):
   • Bảng hiện tại : dòng đầu mỗi file hệ thống
@@ -25,11 +27,11 @@ import re
 import subprocess
 import sys
 
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 
 OUTPUT = os.path.join("docs", "VERSIONS.md")
 PATTERNS = [".github/workflows/*.yml", ".github/workflows/*.yaml", ".github/scripts/*.py",
-            ".github/scripts/modules/*.py", ".github/scripts/core/*.py", ".github/*.json"]
+            ".github/scripts/modules/*.py", ".github/scripts/core/*.py", ".github/*.json", ".github/ISSUE_TEMPLATE/*.yml"]
 RE_LINE = re.compile(r"^(?:#|<!--)\s*version:\s*(\d+\.\d+\.\d+)\s*(?:\|\s*(\d{4}-\d{2}-\d{2}))?\s*(?:\|\s*(.*?))?\s*(?:-->)?\s*$")
 RE_JSON = re.compile(r'"_version"\s*:\s*"([^"]+)"')
 RE_VERSION = re.compile(r"^(\d+\.\d+\.\d+)\s*(?:\|\s*(\d{4}-\d{2}-\d{2}))?\s*(?:\|\s*(.*))?$")
@@ -180,7 +182,23 @@ def _today():
     return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime("%Y-%m-%d")
 
 
-def _stamp_text(text, old, today):
+RE_PATH = re.compile(r"^(?:#|<!--)\s*\.github/\S+\s*(?:-->)?$")
+
+
+def _ensure_path(lines, idx, path, prefix):
+    """Dòng ngay dưới 'version:' là đường dẫn thật của file (sai/thiếu thì sửa). Trả True nếu có đổi."""
+    want = f"<!-- {path} -->" if prefix else f"# {path}"
+    nxt = idx + 1
+    if nxt < len(lines) and RE_PATH.match(lines[nxt].strip()):
+        if lines[nxt] == want:
+            return False
+        lines[nxt] = want
+        return True
+    lines.insert(nxt, want)
+    return True
+
+
+def _stamp_text(text, old, today, path=None):
     """Trả (text mới, mô tả) hoặc (None, None) nếu không cần đổi."""
     lines = text.split("\n")
     idx = next((i for i, l in enumerate(lines[:8]) if RE_LINE.match(l.strip())), None)
@@ -190,6 +208,8 @@ def _stamp_text(text, old, today):
         while at < len(lines[:2]) and (lines[at].startswith("#!") or "coding" in lines[at][:20]):
             at += 1
         lines.insert(at, f"# version: 1.0.0 | {today} | tự gán lần đầu")
+        if path:
+            _ensure_path(lines, at, path, False)
         return "\n".join(lines), "1.0.0 (mới)"
     m = RE_LINE.match(lines[idx].strip())
     ver, date, note = m.group(1), m.group(2) or "", (m.group(3) or "").strip()
@@ -201,10 +221,11 @@ def _stamp_text(text, old, today):
     if new_ver != ver:                # tự tăng số: dòng cũ trở thành 'trước đó' (rồi bị cắt theo KEEP_ENTRIES)
         note = SEP.join(["sửa nội dung (tự gán)", f"{ver} | {date or today} | {parts[0] or '—'}"] + parts[1:])
     trimmed = trim_note(note)
-    if new_ver == ver and date == today and trimmed == note:
+    prefix = lines[idx].lstrip()[:4] == "<!--"
+    path_changed = _ensure_path(lines, idx, path, prefix) if path else False
+    if new_ver == ver and date == today and trimmed == note and not path_changed:
         return None, None
     note = trimmed
-    prefix = lines[idx].lstrip()[:4] == "<!--"
     body = f"version: {new_ver} | {today}" + (f" | {note}" if note else "")
     lines[idx] = f"<!-- {body} -->" if prefix else f"# {body}"
     return "\n".join(lines), new_ver
@@ -226,7 +247,7 @@ def cmd_stamp(before, sha):
             continue
         old = parse(git("show", f"{before}:{path}")) if ok_before else None
         text = read(path)
-        new_text, label = _stamp_text(text, old, today)
+        new_text, label = _stamp_text(text, old, today, path)
         if new_text is None:
             continue
         with open(path, "w", encoding="utf-8", newline="") as fh:
@@ -236,15 +257,34 @@ def cmd_stamp(before, sha):
     print(f"Tự gán version: {done} file.")
 
 
+def cmd_paths():
+    """Điền/sửa dòng '# <đường dẫn thật>' cho mọi file hệ thống đã có dòng version (không đụng số version/ngày)."""
+    done = 0
+    for path in managed_files():
+        if not path.endswith((".py", ".yml", ".yaml")):
+            continue
+        lines = read(path).split("\n")
+        idx = next((i for i, l in enumerate(lines[:8]) if RE_LINE.match(l.strip())), None)
+        if idx is None or not _ensure_path(lines, idx, path, False):
+            continue
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            fh.write("\n".join(lines))
+        print(f"📍 {path}")
+        done += 1
+    print(f"Đã sửa dòng đường dẫn: {done} file.")
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     if args[:1] == ["--check"] and len(args) == 3:
         cmd_check(args[1], args[2])
     elif args[:1] == ["--stamp"] and len(args) == 3:
         cmd_stamp(args[1], args[2])
+    elif args == ["--paths"]:
+        cmd_paths()
     elif not args:
         cmd_generate()
     elif args == ["--version"]:
         print(__version__)
     else:
-        sys.exit("Dùng: versions.py | versions.py --check TRƯỚC SAU | versions.py --stamp TRƯỚC SAU | versions.py --version")
+        sys.exit("Dùng: versions.py | versions.py --check TRƯỚC SAU | versions.py --stamp TRƯỚC SAU | versions.py --paths | versions.py --version")
