@@ -1,10 +1,8 @@
 # 📂 Cấu trúc hệ thống
 
-> ⏱️ Cập nhật **31/12/2026 17:27** (giờ Hà Nội) · 📁 **151** thư mục · 📄 **816** tệp
+> ⏱️ Cập nhật **01/01/2027 07:46** (giờ Hà Nội) · 📁 **151** thư mục · 📄 **817** tệp
 >
 > 🕸️ **[Mở đồ thị tương tác](https://2kgt.github.io/docs/tree.html)**
-
-📝 *Thay đổi thư mục so với lần quét trước: ✨ +1 thư mục mới* — xem chi tiết tại `docs/CHANGELOG.md`
 
 ```text
 🎄 Root/  8 tệp · không đuôi .html .md +1

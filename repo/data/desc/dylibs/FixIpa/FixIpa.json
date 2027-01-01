@@ -28,7 +28,7 @@
     },
     {
       "label": "Phát hành",
-      "value": "31/12/2026"
+      "value": "01/01/2027"
     },
     {
       "label": "Định danh",
@@ -55,6 +55,6 @@
   "sha1": "efbe251f7386428c700ce02e8018a3b7212e52fb",
   "sha256": "7cadeeaf5880a2b3bf5e3bb40bd99e609f18eb62ddf5a1b889a0bea14eee9421",
   "downloadURL": "https://2kgt.github.io/repo/dylibs/SideloadFix/FixIpa.dylib",
-  "versionDate": "2026-12-31T10:25:52Z",
-  "generated_at": "2026-12-31T10:27:00Z"
+  "versionDate": "2027-01-01T00:45:58Z",
+  "generated_at": "2027-01-01T00:46:36Z"
 }
