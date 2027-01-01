@@ -1,0 +1,16 @@
+YouTube Music v9.51.1
+
+Cập nhật YouTube Music v9.51.1 · Ytmusic v0.1.4
+
+📱 Ứng dụng: YouTube Music v9.51.1 (com.google.ios.youtubemusic)
+🧩 Tweak đã tiêm: Ytmusic v0.1.4 (rootless)
+🗓️ Phát hành: 2027-01-01
+
+▸ Ytmusic v0.1.4
+🔧 Cải tiến
+- Cập nhật phiên bản v0.1.4
+📌 Hỗ trợ tốt nhất: YouTube Music 9.51.1
+✅ Không phát hiện hook hỏng (224/363 khớp, còn lại chưa kiểm chứng được)
+
+Đầu ra: YouTube_Music_v9.51.1.ipa
+Đóng gói tự động · Package #29

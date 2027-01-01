@@ -1,0 +1,10 @@
+AutoAC v2.1.191
+
+🔧 Cải tiến
+- Cập nhật phiên bản v2.1.191
+
+📌 Hỗ trợ tốt nhất: YouTube 21.49.5
+🧩 Hệ sinh thái: Dylib (inject / sideload) · Rootful (iphoneos-arm) · Roothide (iphoneos-arm64e) · Rootless (iphoneos-arm64)
+🔗 Tích hợp: YouTube X, NoYTPremium
+✅ Không phát hiện hook hỏng (13/22 khớp, còn lại chưa kiểm chứng được)
+🗓️ Phát hành: 17/12/2026

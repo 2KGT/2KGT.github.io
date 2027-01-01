@@ -1,0 +1,32 @@
+<p align="center">
+  <img src="https://2kgt.github.io/repo/data/icons/Kyic-hello.png" width="120" height="120" alt="Kyic Repository" style="border-radius: 28px;">
+</p>
+<h1 align="center">Hallo</h1>
+<p align="center">
+  <a href="https://2kgt.github.io/">
+    <img src="https://img.shields.io/badge/ADD_TO_SOURCE-848ef9?style=for-the-badge&logo=apple&logoColor=white" alt="Add to Source">
+  </a>
+</p>
+
+<p align="center">
+<a href="https://github.com/2KGT/2KGT.github.io/tree/main/.github/workflows/">
+  <img src="https://img.shields.io/badge/Run_Workflow-2ea44f?logo=githubactions&logoColor=white&style=flat-square" alt="Run Workflow">
+</a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/2KGT/repo/tree/main/.github/workflows">
+    <img src="https://img.shields.io/badge/Edit_Workflows-blue?logo=github&style=flat-square" alt="Edit Workflows">
+  </a>
+</p>
+
+<p align="center">
+  Đây là lưu trữ tĩnh (Static Distribution Zone) Kho lưu trữ tổng hợp đồng bộ tự động.
+</p>
+
+<p align="center">
+  <b>──⋆⋅☆⋅⋆જ⁀➴ₖ🦎ᵢ꜀︵✰⋆⋅☆⋅⋆──</b>
+</p>
+
+<p align="center">
+  Made with ❤️ by <b>Kyic</b>
+</p>
+
